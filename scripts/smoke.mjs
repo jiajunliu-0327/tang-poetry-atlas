@@ -5,6 +5,7 @@
  */
 import { createServer } from 'vite';
 import { fileURLToPath } from 'node:url';
+import fs from 'node:fs';
 
 const server = await createServer({
   server: { middlewareMode: true },
@@ -123,6 +124,15 @@ try {
   for (let i = 1; i < EMPERORS.length; i++) {
     ok(EMPERORS[i].start >= EMPERORS[i - 1].start, `帝王顺序异常: ${EMPERORS[i].short}`);
     ok(EMPERORS[i].start <= EMPERORS[i - 1].end + 1, `帝王分段存在空缺: ${EMPERORS[i - 1].short}→${EMPERORS[i].short}`);
+  }
+
+  // 画像路径：源码中不得写死绝对路径（'/' 开头在 GitHub Pages 等子路径部署下会 404，须经 BASE_URL 拼接）
+  {
+    const portraitsSrc = fs.readFileSync(fileURLToPath(new URL('../src/data/portraits.ts', import.meta.url)), 'utf8');
+    ok(
+      !portraitsSrc.includes("'/portraits/") && !portraitsSrc.includes('"/portraits/'),
+      'portraits.ts 存在绝对路径写法，子路径部署会 404（应使用 BASE_URL 拼接）'
+    );
   }
 
   // 诗中提及地点联动

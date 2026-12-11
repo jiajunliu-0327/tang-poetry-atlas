@@ -5,26 +5,29 @@ import type { Poet } from '../types';
  * 授权：除刘禹锡像（CC BY-SA 3.0，署名见 PORTRAIT_CREDITS）外均为 Public domain。
  * 图源明细见 README「画像图源与授权」。
  */
+// 画像路径必须基于 BASE_URL（vite base 为 './'），否则 GitHub Pages 等子路径部署时绝对路径会 404
+const p = (file: string) => `${import.meta.env.BASE_URL}portraits/${file}`;
+
 export const PORTRAITS: Record<string, string> = {
-  libai: '/portraits/libai.jpg',
-  dufu: '/portraits/dufu.jpg',
-  dushenyan: '/portraits/dushenyan.jpg',
-  zhangjiuling: '/portraits/zhangjiuling.jpg',
-  xuetao: '/portraits/xuetao.jpg',
-  wangwei: '/portraits/wangwei.jpg',
-  baijuyi: '/portraits/baijuyi.jpg',
-  menghaoran: '/portraits/menghaoran.jpg',
-  hanyu: '/portraits/hanyu.jpg',
-  liuzongyuan: '/portraits/liuzongyuan.jpg',
-  liuyuxi: '/portraits/liuyuxi.jpg',
-  lishangyin: '/portraits/lishangyin.jpg',
-  dumu: '/portraits/dumu.jpg',
-  wangchangling: '/portraits/wangchangling.jpg',
-  gaoshi: '/portraits/gaoshi.jpg',
-  hezhizhang: '/portraits/hezhizhang.png',
-  chenziang: '/portraits/chenziang.jpg',
-  lihe: '/portraits/lihe.jpg',
-  yuanzhen: '/portraits/yuanzhen.jpg',
+  libai: p('libai.jpg'),
+  dufu: p('dufu.jpg'),
+  dushenyan: p('dushenyan.jpg'),
+  zhangjiuling: p('zhangjiuling.jpg'),
+  xuetao: p('xuetao.jpg'),
+  wangwei: p('wangwei.jpg'),
+  baijuyi: p('baijuyi.jpg'),
+  menghaoran: p('menghaoran.jpg'),
+  hanyu: p('hanyu.jpg'),
+  liuzongyuan: p('liuzongyuan.jpg'),
+  liuyuxi: p('liuyuxi.jpg'),
+  lishangyin: p('lishangyin.jpg'),
+  dumu: p('dumu.jpg'),
+  wangchangling: p('wangchangling.jpg'),
+  gaoshi: p('gaoshi.jpg'),
+  hezhizhang: p('hezhizhang.png'),
+  chenziang: p('chenziang.jpg'),
+  lihe: p('lihe.jpg'),
+  yuanzhen: p('yuanzhen.jpg'),
 };
 
 export const PORTRAIT_CREDITS: string[] = [

@@ -19,7 +19,9 @@
       "Bash(gh repo *)",
       "Bash(xargs -I{} curl -s -m 10 -o /dev/null -w \"JS bundle: %{http_code}\\\\n\" \"https://jiajunliu-0327.github.io/tang-poetry-atlas/{}\")",
       "Bash(git commit *)",
-      "Bash(git push *)"
+      "Bash(git push *)",
+      "Bash(grep -o '.\\\\{0,60\\\\}portraits.\\\\{0,60\\\\}' dist/assets/index-Bd7N_7R0.js)",
+      "Bash(grep -o '.\\\\{0,15\\\\}portraits/.\\\\{0,25\\\\}')"
     ]
   }
 }
