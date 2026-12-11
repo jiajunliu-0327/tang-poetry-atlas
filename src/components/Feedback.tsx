@@ -8,7 +8,7 @@ interface Props {
 const CREDIT = '刘家骏 与 DeepSeek-V4-Pro 合作创作';
 
 /** 静态部署环境下的表单服务：formspree.io 表单，反馈将发送至站长邮箱 */
-const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xbgygppo';
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xyejebbo';
 
 /** 反馈通道：开发模式经服务器转发邮件；线上部署走表单服务或给出友好提示 */
 export function Feedback({ year, onClose }: Props) {
