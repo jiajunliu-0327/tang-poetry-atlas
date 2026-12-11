@@ -1,0 +1,34 @@
+/** 数据聚合入口：所有实体由此统一导出，便于后续替换为数据库或导入接口 */
+import type { HistEvent, HistLoc, Poem, Poet, PoetRelation } from '../types';
+import { CHU_POETS } from './poets/chu';
+import { SHENG_POETS } from './poets/sheng';
+import { ZHONG_POETS } from './poets/zhong';
+import { WAN_POETS } from './poets/wan';
+import { CHU_POEMS } from './poems/chu';
+import { SHENG_POEMS_1 } from './poems/sheng1';
+import { SHENG_POEMS_2 } from './poems/sheng2';
+import { ZHONG_POEMS } from './poems/zhong';
+import { WAN_POEMS } from './poems/wan';
+import { EVENTS } from './events';
+import { RELATIONS } from './relations';
+import { LOCATIONS, RIVERS, RIDGES } from './locations';
+import { CIRCUITS, CIRCUIT_15_OVERRIDES } from './circuits';
+import { MEETINGS } from './meetings';
+import { COASTLINES, MODERN_NEIGHBORS, NEIGHBORS, SEAS } from './neighbors';
+import { EMPERORS, emperorOfYear } from './emperors';
+import { POEM_MENTIONS } from './poemMentions';
+export { POEM_MENTIONS };
+export { EVENTS, RELATIONS, LOCATIONS, RIVERS, RIDGES, CIRCUITS, CIRCUIT_15_OVERRIDES, MEETINGS, COASTLINES, NEIGHBORS, MODERN_NEIGHBORS, SEAS, EMPERORS, emperorOfYear };
+export type { Circuit } from './circuits';
+export type { Meeting } from './meetings';
+export type { NeighborLabel } from './neighbors';
+export type { Emperor } from './emperors';
+
+export const POETS: Poet[] = [...CHU_POETS, ...SHENG_POETS, ...ZHONG_POETS, ...WAN_POETS];
+export const POEMS: Poem[] = [...CHU_POEMS, ...SHENG_POEMS_1, ...SHENG_POEMS_2, ...ZHONG_POEMS, ...WAN_POEMS];
+export { SOURCES } from './sources';
+export { TERRITORIES, territoryForYear } from './territories';
+export { TERRITORY_PERIODS, LIT_PERIODS, territoryPeriodForYear, litPeriodForYear } from './periods';
+export { LOC_BY_ID } from './locations';
+export { CHINA_PROVINCES } from './chinaProvinces';
+export type { HistEvent, HistLoc, Poem, Poet, PoetRelation };

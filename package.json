@@ -1,0 +1,27 @@
+{
+  "name": "tang-poetry-atlas",
+  "private": true,
+  "version": "1.0.0",
+  "description": "中国诗歌时空志·唐朝篇 Tang Dynasty Poetry Atlas — 交互式唐代诗歌历史地图",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "nodemailer": "^10.6.6",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.12",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
