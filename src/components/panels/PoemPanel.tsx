@@ -29,7 +29,7 @@ export function PoemPanel({ poem, onOpen, onLocate }: Props) {
       <div className="panel-body">
         <div className="poem-text">{poem.text}</div>
         {poem.funFact && (
-          <div className="fun-fact"><span className="fun-badge">趣</span>{poem.funFact}</div>
+          <div className="fun-fact"><span className="fun-badge" title="彩蛋 · 亦取「喝彩」之意">彩</span>{poem.funFact}</div>
         )}
 
         <Section title="创作时间" right={<CredBadge cred={poem.credibility.date} />}>

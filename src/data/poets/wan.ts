@@ -1042,5 +1042,493 @@ export const WAN_POETS: Poet[] = [
       ]
     }
   ]
+},
+{
+  "id": "huangchao",
+  "name": "黄巢",
+  "born": 820,
+  "died": 884,
+  "bornUncertain": true,
+  "native": "曹州冤句（今山东菏泽西南）人",
+  "birthplaceLoc": "yuanju",
+  "deathplaceLoc": "langhugu",
+  "school": "无固定流派（传诗三首）",
+  "style": "咏物言志，气魄雄奇",
+  "status": "唐末农民起义领袖",
+  "intro": "曹州冤句人，盐贩出身。屡举进士不第，乾符二年（875）聚众响应王仙芝起义，广明元年（880）攻陷长安称帝，国号大齐。中和四年（884）兵败身亡。《全唐诗》卷七三三存诗三首，《不第后赋菊》传诵最广。",
+  "representative": [
+    "不第后赋菊"
+  ],
+  "sources": [
+    {
+      "source": "jts",
+      "credibility": "A",
+      "detail": "卷二〇〇·黄巢传"
+    },
+    {
+      "source": "xts",
+      "credibility": "A",
+      "detail": "卷二二五下·黄巢传"
+    },
+    {
+      "source": "zztj",
+      "credibility": "A",
+      "detail": "卷二五二至二五六"
+    },
+    {
+      "source": "qts",
+      "credibility": "B",
+      "detail": "卷七三三·黄巢小传"
+    }
+  ],
+  "events": [
+    {
+      "id": "huangchao-e1",
+      "label": "出生",
+      "year": 820,
+      "yearUncertain": true,
+      "loc": "yuanju",
+      "kind": "birth",
+      "detail": "约长庆年间生于曹州冤句。生年史书无明文，820 系通行辞书推定。",
+      "credibility": "C",
+      "sources": [
+        {
+          "source": "xts",
+          "credibility": "C",
+          "detail": "卷二二五下·黄巢传（籍贯）"
+        }
+      ]
+    },
+    {
+      "id": "huangchao-e2",
+      "label": "屡举进士不第",
+      "year": 874,
+      "yearUncertain": true,
+      "loc": "changan",
+      "kind": "exam",
+      "detail": "屡应进士举不第，具体年份无确载，此取其起兵前不久应试长安推定。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "zztj",
+          "credibility": "B",
+          "detail": "卷二五二"
+        },
+        {
+          "source": "qts",
+          "credibility": "B",
+          "detail": "卷七三三·黄巢小传"
+        }
+      ]
+    },
+    {
+      "id": "huangchao-e3",
+      "label": "聚众响应王仙芝起义",
+      "year": 875,
+      "loc": "yuanju",
+      "kind": "war",
+      "detail": "乾符二年（875），王仙芝起兵长垣，黄巢聚众数千响应于冤句。",
+      "credibility": "A",
+      "sources": [
+        {
+          "source": "zztj",
+          "credibility": "A",
+          "detail": "卷二五二"
+        },
+        {
+          "source": "jts",
+          "credibility": "A",
+          "detail": "卷二〇〇·黄巢传"
+        }
+      ]
+    },
+    {
+      "id": "huangchao-e4",
+      "label": "攻占广州",
+      "year": 879,
+      "loc": "guangzhou",
+      "kind": "war",
+      "detail": "乾符六年（879）攻陷广州，旋弃城北还。",
+      "credibility": "A",
+      "sources": [
+        {
+          "source": "zztj",
+          "credibility": "A",
+          "detail": "卷二五三"
+        }
+      ]
+    },
+    {
+      "id": "huangchao-e5",
+      "label": "攻陷长安，称帝建大齐",
+      "year": 880,
+      "loc": "changan",
+      "kind": "war",
+      "detail": "广明元年十二月（西历 881 年 1 月）攻入长安，即皇帝位，国号大齐，改元金统。",
+      "credibility": "A",
+      "sources": [
+        {
+          "source": "zztj",
+          "credibility": "A",
+          "detail": "卷二五四"
+        },
+        {
+          "source": "jts",
+          "credibility": "A",
+          "detail": "卷二〇〇·黄巢传"
+        }
+      ]
+    },
+    {
+      "id": "huangchao-e6",
+      "label": "兵败身亡",
+      "year": 884,
+      "loc": "langhugu",
+      "kind": "death",
+      "detail": "中和四年（884）六月兵败退至泰山狼虎谷，自杀（一说为其甥林言所杀）。",
+      "credibility": "A",
+      "sources": [
+        {
+          "source": "zztj",
+          "credibility": "A",
+          "detail": "卷二五六"
+        },
+        {
+          "source": "xts",
+          "credibility": "A",
+          "detail": "卷二二五下·黄巢传"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "gaopian",
+  "name": "高骈",
+  "zi": "千里",
+  "born": 821,
+  "died": 887,
+  "native": "幽州（今北京）人",
+  "birthplaceLoc": "youzhou",
+  "deathplaceLoc": "yangzhou",
+  "school": "无固定流派",
+  "style": "写景明丽，晚年寄情方术",
+  "status": "唐末名将、诗人",
+  "intro": "幽州人，禁军世家出身。乾符六年（879）为淮南节度使，镇扬州。黄巢陷长安时坐拥重兵不勤王。光启三年（887）为部将所杀。《山亭夏日》写景传诵。",
+  "representative": [
+    "山亭夏日"
+  ],
+  "sources": [
+    {
+      "source": "jts",
+      "credibility": "A",
+      "detail": "卷一八二·高骈传"
+    },
+    {
+      "source": "xts",
+      "credibility": "A",
+      "detail": "卷二二四下·高骈传"
+    }
+  ],
+  "events": [
+    {
+      "id": "gaopian-e1",
+      "label": "出生",
+      "year": 821,
+      "loc": "youzhou",
+      "kind": "birth",
+      "detail": "长庆元年生于幽州。",
+      "credibility": "A",
+      "sources": [
+        {
+          "source": "jts",
+          "credibility": "A",
+          "detail": "卷一八二·高骈传"
+        }
+      ]
+    },
+    {
+      "id": "gaopian-e2",
+      "label": "淮南节度使",
+      "year": 879,
+      "loc": "yangzhou",
+      "kind": "office",
+      "detail": "乾符六年迁淮南节度使，镇扬州。",
+      "credibility": "A",
+      "sources": [
+        {
+          "source": "zztj",
+          "credibility": "A",
+          "detail": "卷二五三"
+        }
+      ]
+    },
+    {
+      "id": "gaopian-e3",
+      "label": "为部将所杀",
+      "year": 887,
+      "loc": "yangzhou",
+      "kind": "death",
+      "detail": "光启三年部将毕师铎陷扬州，高骈被囚杀。",
+      "credibility": "A",
+      "sources": [
+        {
+          "source": "jts",
+          "credibility": "A",
+          "detail": "卷一八二·高骈传"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "lixianyong",
+  "name": "李咸用",
+  "native": "不详（一说陇西人）",
+  "school": "无固定流派",
+  "style": "清新流利",
+  "status": "唐末诗人",
+  "intro": "生卒年不详，约咸通乾符间在世。工诗，与来鹏等交游，存诗三卷。",
+  "representative": [
+    "自君之出矣"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "B",
+      "detail": "李咸用小传"
+    }
+  ],
+  "events": []
+},
+{
+  "id": "zhangqiao",
+  "name": "张乔",
+  "native": "池州（今安徽贵池）人",
+  "school": "无固定流派",
+  "style": "清雅淡远",
+  "status": "唐末诗人，咸通十哲之一",
+  "intro": "生卒年不详。咸通末应举不第，隐居九华山。与许棠、郑谷等并称「咸通十哲」。",
+  "representative": [
+    "河湟旧卒"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "B",
+      "detail": "张乔小传"
+    }
+  ],
+  "events": [
+    {
+      "id": "zhangqiao-e1",
+      "label": "应举不第",
+      "year": 879,
+      "yearUncertain": true,
+      "loc": "changan",
+      "kind": "exam",
+      "detail": "约咸通末应进士举不第，后隐九华山。",
+      "credibility": "C",
+      "sources": [
+        {
+          "source": "qts",
+          "credibility": "C",
+          "detail": "张乔小传"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "luoye",
+  "name": "罗邺",
+  "native": "余杭（今浙江杭州）人",
+  "school": "无固定流派",
+  "style": "清丽沉郁",
+  "status": "唐末诗人，与罗隐罗虬并称三罗",
+  "intro": "生卒年不详，约咸通乾符间在世。屡举不第，与罗隐、罗虬并称「三罗」。",
+  "representative": [
+    "秋怨"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "B",
+      "detail": "罗邺小传"
+    }
+  ],
+  "events": []
+},
+{
+  "id": "peishuo",
+  "name": "裴说",
+  "native": "桂州（今广西桂林）人",
+  "school": "无固定流派",
+  "style": "凄清感人",
+  "status": "唐末进士",
+  "intro": "生卒年不详。天祐三年（906）进士。乱离之际诗多故国之思。",
+  "representative": [
+    "乱中偷路入故乡"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "B",
+      "detail": "裴说小传"
+    }
+  ],
+  "events": [
+    {
+      "id": "peishuo-e1",
+      "label": "进士及第",
+      "year": 906,
+      "loc": "changan",
+      "kind": "exam",
+      "detail": "天祐三年进士及第。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "qts",
+          "credibility": "B",
+          "detail": "裴说小传"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "caosong",
+  "name": "曹松",
+  "native": "舒州（今安徽潜山）人",
+  "school": "无固定流派",
+  "style": "沉郁悲慨",
+  "status": "唐末进士，五老榜之一",
+  "intro": "生卒年不详，约830—903年间在世。光化四年（901）进士，年七十余，与王希羽等四人同年登第，时号「五老榜」。",
+  "representative": [
+    "己亥岁"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "B",
+      "detail": "曹松小传"
+    }
+  ],
+  "events": [
+    {
+      "id": "caosong-e1",
+      "label": "进士及第",
+      "year": 901,
+      "loc": "changan",
+      "kind": "exam",
+      "detail": "光化四年进士及第，年七十余，号「五老榜」。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "qts",
+          "credibility": "B",
+          "detail": "曹松小传"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "chenyulan",
+  "name": "陈玉兰",
+  "native": "不详",
+  "school": "无固定流派",
+  "style": "朴实深挚",
+  "status": "唐末诗人（王驾之妻）",
+  "intro": "生卒年不详，王驾之妻。《寄夫》通行题陈玉兰作，一作王驾《古意》，作者归属存疑。",
+  "representative": [
+    "寄夫"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "D",
+      "detail": "卷七九九·陈玉兰《寄夫》题注"
+    }
+  ],
+  "events": []
+},
+{
+  "id": "shenbin",
+  "name": "沈彬",
+  "native": "筠州高安（今江西高安）人",
+  "school": "无固定流派",
+  "style": "清苦可诵",
+  "status": "唐末五代诗人",
+  "intro": "生卒年不详，约唐末至南唐间在世。唐末乱离，后入南唐为秘书郎。",
+  "representative": [
+    "吊边人"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "B",
+      "detail": "沈彬小传"
+    }
+  ],
+  "events": []
+},
+{
+  "id": "zhaogu",
+  "name": "赵嘏",
+  "zi": "承祐",
+  "native": "楚州山阳（今江苏淮安）人",
+  "school": "无固定流派",
+  "style": "清圆流美",
+  "status": "会昌进士，世称赵渭南",
+  "intro": "生卒年不详（约806—853）。会昌四年（844）进士。官渭南尉，世称「赵渭南」。「长笛一声人倚楼」传为绝唱。",
+  "representative": [
+    "江楼感旧"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "B",
+      "detail": "赵嘏小传"
+    }
+  ],
+  "events": [
+    {
+      "id": "zhaogu-e1",
+      "label": "进士及第",
+      "year": 844,
+      "loc": "changan",
+      "kind": "exam",
+      "detail": "会昌四年进士及第。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "qts",
+          "credibility": "B",
+          "detail": "赵嘏小传"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "cuilu",
+  "name": "崔橹",
+  "native": "荆南（今湖北江陵）人",
+  "school": "无固定流派",
+  "style": "华艳工丽",
+  "status": "唐末诗人",
+  "intro": "生卒年不详，唐末人，大中间举进士（一说广明中）。《华清宫》三首传世。",
+  "representative": [
+    "华清宫"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "B",
+      "detail": "崔橹小传"
+    }
+  ],
+  "events": []
 }
 ];

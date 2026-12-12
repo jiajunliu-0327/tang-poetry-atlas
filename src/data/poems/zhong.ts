@@ -235,6 +235,22 @@ export const ZHONG_POEMS: Poem[] = [
     textVerified: false,
     sources: REFS(R('qts', 'A'), R('tsjs', 'B', '晚春条目')),
   },
+  {
+    id: 'hanyu-tiaozhangji',
+    title: '调张籍',
+    poetId: 'hanyu',
+    genre: '五言古诗',
+    themes: ['咏怀', '人生感悟'],
+    text: '李杜文章在，光焰万丈长。\n不知群儿愚，那用故谤伤。\n蚍蜉撼大树，可笑不自量。\n伊我生其后，举颈遥相望。\n夜梦多见之，昼思反微茫。\n徒观斧凿痕，不瞩治水航。\n想当施手时，巨刃磨天扬。\n垠崖划崩豁，乾坤摆雷硠。\n惟此两夫子，家居率荒凉。\n帝欲长吟哦，故遣起且僵。\n剪翎送笼中，使看百鸟翔。\n平生千万篇，金薤垂琳琅。\n仙官敕六丁，雷电下取将。\n流落人间者，太山一毫芒。\n我愿生两翅，捕逐出八荒。\n精诚忽交通，百怪入我肠。\n刺手拔鲸牙，举瓢酌天浆。\n腾身跨汗漫，不着织女襄。\n顾语地上友，经营无太忙。\n乞君飞霞佩，与我高颉颃。',
+    date: { start: 797, end: 816, uncertain: true, note: '系年诸说纷纭：方成珪系元和元年，钱仲联系元和十一年，当代学者或主贞元十三、十四年（797—798）汴州时期' },
+    place: { uncertain: true, note: '或作于汴州（贞元说）或长安（元和说），无定论' },
+    background: '韩愈以诗论诗，盛赞李杜、讥斥谤伤者；或谓因元白「尊杜抑李」之论而发，亦有学者主为汴州时期指点张籍学诗之作。',
+    credibility: { date: 'D', place: 'D', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷三四〇（维基文库影印底本）',
+    funFact: '韩愈骂起人来也文雅：讥讽谤伤李杜的人是「蚍蜉撼大树」。蚍蜉没有被撼动，这个成语倒是传了一千多年。',
+    sources: REFS(R('qts', 'A', '卷三四〇'), R('hjls', 'B', '系年诸说'), R('tsjs', 'B', '调张籍条目')),
+  },
 
   // ═══════════ 柳宗元 ═══════════
   {
@@ -629,7 +645,8 @@ export const ZHONG_POEMS: Poem[] = [
     "place": "B",
     "text": "A"
   },
-  "textVerified": false,
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二三八（维基文库影印底本，题《省试湘灵鼓瑟》）；善鼓一作善拊，冯夷空一作冯夷徒，苍梧来一作苍梧成，流水传潇一作流水传湘。",
   "sources": [
     {
       "source": "qts",
@@ -1048,38 +1065,119 @@ export const ZHONG_POEMS: Poem[] = [
 },
 {
   "id": "yuanzhen-qianbei",
-  "title": "遣悲怀·其二",
+  "title": "遣悲怀三首·其二",
   "poetId": "yuanzhen",
   "genre": "七言律诗",
   "themes": [
     "爱情与友情"
   ],
-  "text": "昔日戏言身后意，今朝都到眼前来。\n衣裳已施行看尽，针线犹存未忍开。\n尚想旧情怜婢仆，也曾因梦送钱财。\n诚知此恨人人有，贫贱夫妻百事哀。",
+  "text": "昔日戏言身后意，今朝皆到眼前来。\n衣裳已施行看尽，针线犹存未忍开。\n尚想旧情怜婢仆，也曾因梦送钱财。\n诚知此恨人人有，贫贱夫妻百事哀。",
   "date": {
     "year": 809,
     "uncertain": true,
-    "note": "约元和四年悼亡妻韦丛"
+    "note": "约元和四年（809）悼亡妻韦丛后作"
   },
   "place": {
     "uncertain": true,
     "note": "创作地点待考"
   },
-  "background": "《遣悲怀》三首之一，悼亡之作，语浅情深。",
+  "background": "《遣悲怀三首》其二，以家常琐事写悼亡之痛，「贫贱夫妻百事哀」传诵千古。",
   "credibility": {
     "date": "C",
-    "place": "C",
+    "place": "D",
     "text": "A"
   },
-  "textVerified": false,
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷四〇四（维基文库影印底本）；今朝皆到，通行本多作今朝都到。",
   "sources": [
     {
       "source": "qts",
-      "credibility": "A"
+      "credibility": "A",
+      "detail": "卷四〇四"
     },
     {
       "source": "tsjs",
       "credibility": "B",
-      "detail": "遣悲怀·其二条目"
+      "detail": "遣悲怀条目"
+    }
+  ]
+},
+{
+  "id": "yuanzhen-qianbeihuai1",
+  "title": "遣悲怀三首·其一",
+  "poetId": "yuanzhen",
+  "genre": "七言律诗",
+  "themes": [
+    "爱情与友情"
+  ],
+  "text": "谢公最小偏怜女，嫁与黔娄百事乖。\n顾我无衣搜荩箧，泥他沽酒拔金钗。\n野蔬充膳甘长藿，落叶添薪仰古槐。\n今日俸钱过十万，与君营奠复营斋。",
+  "date": {
+    "year": 809,
+    "uncertain": true,
+    "note": "约元和四年（809）悼亡妻韦丛后作"
+  },
+  "place": {
+    "uncertain": true,
+    "note": "创作地点待考"
+  },
+  "background": "《遣悲怀三首》其一，追忆韦丛出身名门而甘守贫贱，以「泥他沽酒拔金钗」等琐事写尽贫贱夫妻深情。",
+  "credibility": {
+    "date": "C",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷四〇四（维基文库影印底本）；嫁与一作自嫁，荩箧一作画箧，与君一作为君。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷四〇四"
+    },
+    {
+      "source": "tsjs",
+      "credibility": "B",
+      "detail": "遣悲怀条目"
+    }
+  ]
+},
+{
+  "id": "yuanzhen-qianbeihuai3",
+  "title": "遣悲怀三首·其三",
+  "poetId": "yuanzhen",
+  "genre": "七言律诗",
+  "themes": [
+    "爱情与友情",
+    "人生感悟"
+  ],
+  "text": "闲坐悲君亦自悲，百年都是几多时？\n邓攸无子寻知命，潘岳悼亡犹费词。\n同穴窅冥何所望？他生缘会更难期。\n惟将终夜长开眼，报答平生未展眉。",
+  "date": {
+    "year": 809,
+    "uncertain": true,
+    "note": "约元和四年（809）悼亡妻韦丛后作"
+  },
+  "place": {
+    "uncertain": true,
+    "note": "创作地点待考"
+  },
+  "background": "《遣悲怀三首》其三，以「终夜长开眼」写鳏居之痛，报答妻子平生未展之眉，为悼亡诗绝唱。",
+  "credibility": {
+    "date": "C",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷四〇四（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷四〇四"
+    },
+    {
+      "source": "tsjs",
+      "credibility": "B",
+      "detail": "遣悲怀条目"
     }
   ]
 },
@@ -1487,6 +1585,1017 @@ export const ZHONG_POEMS: Poem[] = [
       "source": "tsjs",
       "credibility": "B",
       "detail": "重别梦得条目"
+    }
+  ]
+},
+// ═══════════ 贾岛 ═══════════
+{
+  "id": "jiadao-jianke",
+  "title": "剑客",
+  "poetId": "jiadao",
+  "genre": "五言绝句",
+  "themes": [
+    "咏怀"
+  ],
+  "text": "十年磨一剑，霜刃未曾试。\n今日把似君，谁为不平事？",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "托剑客自喻，寓十年苦读、待一试锋芒之志。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷五七一（题一作《述剑》）；把似一作把示，谁为一作谁有。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷五七一"
+    }
+  ]
+},
+// ═══════════ 崔护 ═══════════
+{
+  "id": "cuihu-tiduchengnanzhuang",
+  "title": "题都城南庄",
+  "poetId": "cuihu",
+  "genre": "七言绝句",
+  "themes": [
+    "爱情与友情",
+    "人生感悟"
+  ],
+  "text": "去年今日此门中，人面桃花相映红。\n人面不知何处去，桃花依旧笑春风。",
+  "date": {
+    "year": 796,
+    "uncertain": true,
+    "note": "据《本事诗》所载本事，约贞元十二年前后"
+  },
+  "place": {
+    "loc": "changan",
+    "uncertain": true,
+    "note": "长安城南"
+  },
+  "background": "《本事诗》载崔护长安城南遇绛娘，次年题诗于门，「人面桃花」因成千古爱情典故。",
+  "credibility": {
+    "date": "C",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷三六八；人面不知何处去一作祗今何处去。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷三六八"
+    },
+    {
+      "source": "tsjs",
+      "credibility": "B",
+      "detail": "卷四〇·崔护条"
+    }
+  ]
+},
+// ═══════════ 颜真卿 ═══════════
+{
+  "id": "yanzhenqing-quanxue",
+  "title": "劝学",
+  "poetId": "yanzhenqing",
+  "genre": "七言绝句",
+  "themes": [
+    "人生感悟"
+  ],
+  "text": "三更灯火五更鸡，正是男儿读书时。\n黑发不知勤学早，白首方悔读书迟。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "劝学名篇，旧题颜真卿作；然《全唐诗》颜真卿名下无此诗，出处与作者归属尚待考索，依通行题署收录。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "D"
+  },
+  "textVerified": false,
+  "sources": [
+    {
+      "source": "tongxing",
+      "credibility": "D",
+      "detail": "旧题颜真卿《劝学》，出处待考"
+    }
+  ]
+},
+// ═══════════ 李涉 ═══════════
+{
+  "id": "lishe-tihelinsisengshe",
+  "title": "题鹤林寺僧舍",
+  "poetId": "lishe",
+  "genre": "七言绝句",
+  "themes": [
+    "人生感悟",
+    "山水田园"
+  ],
+  "text": "终日昏昏醉梦间，忽闻春尽强登山。\n因过竹院逢僧话，又得浮生半日闲。",
+  "date": {
+    "note": "系年无考"
+  },
+  "place": {
+    "uncertain": true,
+    "note": "鹤林寺在润州（今江苏镇江）"
+  },
+  "background": "写忙中得闲之趣，「偷得浮生半日闲」传诵千古。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷四七七；又得浮生半日闲，通行本多作偷得浮生半日闲。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷四七七"
+    },
+    {
+      "source": "tccz",
+      "credibility": "B",
+      "detail": "李涉条"
+    }
+  ]
+},
+// ═══════════ 王维 ═══════════
+{
+  "id": "wangwei-ningbishi",
+  "title": "凝碧诗",
+  "poetId": "wangwei",
+  "genre": "七言绝句",
+  "themes": [
+    "咏史怀古",
+    "社会现实"
+  ],
+  "text": "万户伤心生野烟，百僚何日更朝天。\n秋槐叶落空宫里，凝碧池头奏管弦。",
+  "date": {
+    "year": 756,
+    "note": "至德元载（756）安禄山陷长安后，被拘菩提寺时作"
+  },
+  "place": {
+    "loc": "changan",
+    "uncertain": true,
+    "note": "被拘菩提寺时作于长安"
+  },
+  "background": "安史乱中王维被拘，闻凝碧池宴乐而作，暗寓故国之思；乱平后此诗与其弟王缙之请，使王维得免伪职之罪。",
+  "credibility": {
+    "date": "B",
+    "place": "B",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷一二八（维基文库影印底本）；原题甚长（菩提寺禁裴迪来相看说逆贼等凝碧池上作音乐供奉人等举声便一时泪下私成口号诵示裴迪），通行简称《凝碧诗》。百僚一作百官。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷一二八"
+    },
+    {
+      "source": "jts",
+      "credibility": "A",
+      "detail": "卷一九〇下·王维传"
+    }
+  ]
+},
+// ═══════════ 韦应物 ═══════════
+{
+  "id": "weiyingwu-jiquanjiao",
+  "title": "寄全椒山中道士",
+  "poetId": "weiyingwu",
+  "genre": "五言古诗",
+  "themes": [
+    "山水田园",
+    "爱情与友情"
+  ],
+  "text": "今朝郡斋冷，忽念山中客。\n涧底束荆薪，归来煮白石。\n欲持一瓢酒，远慰风雨夕。\n落叶满空山，何处寻行迹。",
+  "date": {
+    "note": "约任滁州刺史时作，具体年份待考"
+  },
+  "place": {
+    "loc": "chuzhou",
+    "uncertain": true,
+    "note": "全椒山在滁州"
+  },
+  "background": "韦应物任滁州刺史时寄赠全椒山中道士，「落叶满空山，何处寻行迹」空灵高妙，为韦诗清韵之最。",
+  "credibility": {
+    "date": "C",
+    "place": "B",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷一八八（维基文库影印底本）；束荆薪一作采荆薪，远慰一作远寄，满空山一作遍空山。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷一八八"
+    },
+    {
+      "source": "tsjs",
+      "credibility": "B",
+      "detail": "寄全椒山中道士条目"
+    }
+  ]
+},
+// ═══════════ 李益 ═══════════
+{
+  "id": "liyi-gongyuan",
+  "title": "宫怨",
+  "poetId": "liyi",
+  "genre": "七言绝句",
+  "themes": [
+    "爱情与友情"
+  ],
+  "text": "露湿晴花春殿香，月明歌吹在昭阳。\n似将海水添宫漏，共滴长门一夜长。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "以海水添漏喻长门夜永，写失宠宫人之怨，设想奇警。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二八三（维基文库影印底本）；春殿一作宫殿，共滴一作共作。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷二八三"
+    }
+  ]
+},
+{
+  "id": "liyi-suigongyan",
+  "title": "隋宫燕",
+  "poetId": "liyi",
+  "genre": "七言绝句",
+  "themes": [
+    "咏史怀古"
+  ],
+  "text": "燕语如伤旧国春，宫花一落已成尘。\n自从一闭风光后，几度飞来不见人。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "借燕子视角写隋宫荒废，怀古而含沧桑之感。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二八三（维基文库影印底本）；宫花一落，一一作旋。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷二八三"
+    }
+  ]
+},
+// ═══════════ 刘禹锡 ═══════════
+{
+  "id": "liuyuxi-shitoucheng",
+  "title": "石头城",
+  "poetId": "liuyuxi",
+  "genre": "七言绝句",
+  "themes": [
+    "咏史怀古"
+  ],
+  "text": "山围故国周遭在，潮打空城寂寞回。\n淮水东边旧时月，夜深还过女墙来。",
+  "date": {
+    "year": 826,
+    "uncertain": true,
+    "note": "约宝历二年（826）罢和州刺史游金陵时作，《金陵五题》之一"
+  },
+  "place": {
+    "loc": "jinling",
+    "uncertain": true,
+    "note": "金陵"
+  },
+  "background": "《金陵五题》之一，写石头城之空寂，以旧时月见证兴亡，为怀古绝唱。",
+  "credibility": {
+    "date": "C",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷三六五（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷三六五"
+    },
+    {
+      "source": "tsjs",
+      "credibility": "B",
+      "detail": "石头城条目"
+    }
+  ]
+},
+{
+  "id": "liuyuxi-zaiyouxuandu",
+  "title": "再游玄都观",
+  "poetId": "liuyuxi",
+  "genre": "七言绝句",
+  "themes": [
+    "咏怀",
+    "咏史怀古"
+  ],
+  "text": "百亩庭中半是苔，桃花净尽菜花开。\n种桃道士归何处，前度刘郎今又来。",
+  "date": {
+    "year": 828,
+    "note": "大和二年（828）再游玄都观作"
+  },
+  "place": {
+    "loc": "changan"
+  },
+  "background": "距元和十年玄都观诗十四年后，刘禹锡再游玄都观，「前度刘郎今又来」以不屈之姿自嘲自傲。",
+  "credibility": {
+    "date": "B",
+    "place": "A",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷三六五（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷三六五"
+    },
+    {
+      "source": "jts",
+      "credibility": "A",
+      "detail": "卷一六〇·刘禹锡传"
+    }
+  ]
+},
+{
+  "id": "liuyuxi-xuanduguan",
+  "title": "元和十年自朗州至京戏赠看花诸君子",
+  "poetId": "liuyuxi",
+  "genre": "七言绝句",
+  "themes": [
+    "咏怀"
+  ],
+  "text": "紫陌红尘拂面来，无人不道看花回。\n玄都观里桃千树，尽是刘郎去后栽。",
+  "date": {
+    "year": 815,
+    "note": "元和十年（815）自朗州召还长安时作；《全唐诗》题作元和十一年，据《旧唐书》本传作元和十年"
+  },
+  "place": {
+    "loc": "changan"
+  },
+  "background": "刘禹锡贬朗州十年后召还，借玄都观桃花讥刺新贵，执政不悦，复出为连州刺史。",
+  "credibility": {
+    "date": "A",
+    "place": "A",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷三六五（维基文库影印底本，题作《元和十一年自朗州召至京戏赠看花诸君子》）；通行题名从《旧唐书》作元和十年。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷三六五"
+    },
+    {
+      "source": "jts",
+      "credibility": "A",
+      "detail": "卷一六〇·刘禹锡传"
+    }
+  ]
+},
+{
+  "id": "liuyuxi-yugezhehekan",
+  "title": "与歌者何戡",
+  "poetId": "liuyuxi",
+  "genre": "七言绝句",
+  "themes": [
+    "咏史怀古",
+    "人生感悟"
+  ],
+  "text": "二十余年别帝京，重闻天乐不胜情。\n旧人唯有何戡在，更与殷勤唱渭城。",
+  "date": {
+    "year": 828,
+    "uncertain": true,
+    "note": "约大和初再至长安时作"
+  },
+  "place": {
+    "loc": "changan",
+    "uncertain": true
+  },
+  "background": "别京二十余年后重闻旧曲，旧人零落，唯歌者犹在，唱《渭城》一曲而盛衰之感尽出。",
+  "credibility": {
+    "date": "C",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷三六五（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷三六五"
+    }
+  ]
+},
+{
+  "id": "liuyuxi-yangliuzhi",
+  "title": "杨柳枝词·其六",
+  "poetId": "liuyuxi",
+  "genre": "七言绝句",
+  "themes": [
+    "咏史怀古"
+  ],
+  "text": "炀帝行宫汴水滨，数枝杨柳不胜春。\n晚来风起花如雪，飞入宫墙不见人。",
+  "date": {
+    "note": "系年无考"
+  },
+  "place": {
+    "uncertain": true,
+    "note": "汴水之滨（炀帝行宫故址一带）"
+  },
+  "background": "《杨柳枝词九首》之一，借杨柳飞絮写隋宫荒废，怀古而婉约。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷三六五（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷三六五"
+    }
+  ]
+},
+// ═══════════ 白居易 ═══════════
+{
+  "id": "baijuyi-handan",
+  "title": "邯郸冬至夜思家",
+  "poetId": "baijuyi",
+  "genre": "七言绝句",
+  "themes": [
+    "思乡思亲"
+  ],
+  "text": "邯郸驿里逢冬至，抱膝灯前影伴身。\n想得家中夜深坐，还应说着远行人。",
+  "date": {
+    "note": "约贞元末旅次邯郸时作，具体年份待考"
+  },
+  "place": {
+    "loc": "handan",
+    "uncertain": true
+  },
+  "background": "冬至旅次邯郸，不写己之思家，反写家人围坐说远行人，笔法新巧，为思亲名篇。",
+  "credibility": {
+    "date": "C",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷四三六（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷四三六"
+    }
+  ]
+},
+{
+  "id": "baijuyi-yanzilou1",
+  "title": "燕子楼三首·其一",
+  "poetId": "baijuyi",
+  "genre": "七言绝句",
+  "themes": [
+    "爱情与友情",
+    "咏史怀古"
+  ],
+  "text": "满窗明月满帘霜，被冷灯残拂卧床。\n燕子楼中霜月夜，秋来只为一人长。",
+  "date": {
+    "year": 815,
+    "uncertain": true,
+    "note": "约元和十年（815）作，《燕子楼三首》其一"
+  },
+  "place": {
+    "uncertain": true,
+    "note": "燕子楼在徐州"
+  },
+  "background": "张愔爱妾盼盼居徐州燕子楼十余年不嫁，白居易作诗叹之，此为其一。",
+  "credibility": {
+    "date": "C",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷四三八（维基文库影印底本）；满窗明月，通行本多作满床明月。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷四三八"
+    },
+    {
+      "source": "bjyjc",
+      "credibility": "B",
+      "detail": "燕子楼诗序"
+    }
+  ]
+},
+{
+  "id": "baijuyi-yanzilou2",
+  "title": "燕子楼三首·其二",
+  "poetId": "baijuyi",
+  "genre": "七言绝句",
+  "themes": [
+    "爱情与友情",
+    "咏史怀古"
+  ],
+  "text": "钿晕罗衫色似烟，几回欲著即潸然。\n自从不舞霓裳曲，叠在空箱十一年。",
+  "date": {
+    "year": 815,
+    "uncertain": true,
+    "note": "约元和十年（815）作，《燕子楼三首》其二"
+  },
+  "place": {
+    "uncertain": true,
+    "note": "燕子楼在徐州"
+  },
+  "background": "《燕子楼三首》其二，写盼盼收起舞衣、十一年不舞霓裳，以物写情。",
+  "credibility": {
+    "date": "C",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷四三八（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷四三八"
+    },
+    {
+      "source": "bjyjc",
+      "credibility": "B",
+      "detail": "燕子楼诗序"
+    }
+  ]
+},
+{
+  "id": "baijuyi-yanzilou3",
+  "title": "燕子楼三首·其三",
+  "poetId": "baijuyi",
+  "genre": "七言绝句",
+  "themes": [
+    "爱情与友情",
+    "咏史怀古"
+  ],
+  "text": "今春有客洛阳回，曾到尚书墓上来。\n见说白杨堪作柱，争教红粉不成灰。",
+  "date": {
+    "year": 815,
+    "uncertain": true,
+    "note": "约元和十年（815）作，《燕子楼三首》其三"
+  },
+  "place": {
+    "uncertain": true,
+    "note": "燕子楼在徐州"
+  },
+  "background": "《燕子楼三首》其三，以张愔墓木成柱衬红粉成灰之悲，收束三首。",
+  "credibility": {
+    "date": "C",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷四三八（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷四三八"
+    },
+    {
+      "source": "bjyjc",
+      "credibility": "B",
+      "detail": "燕子楼诗序"
+    }
+  ]
+},
+// ═══════════ 戴叔伦 ═══════════
+{
+  "id": "daishulun-chuyesutou",
+  "title": "除夜宿石头驿",
+  "poetId": "daishulun",
+  "genre": "五言律诗",
+  "themes": [
+    "思乡思亲",
+    "人生感悟"
+  ],
+  "text": "旅馆谁相问，寒灯独可亲。\n一年将尽夜，万里未归人。\n寥落悲前事，支离笑此身。\n愁颜与衰鬓，明日又逢春。",
+  "date": {
+    "note": "系年无考"
+  },
+  "place": {
+    "uncertain": true,
+    "note": "石头驿（一说在江西）"
+  },
+  "background": "除夜旅宿，「一年将尽夜，万里未归人」为羁旅除夕绝唱。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二七三（维基文库影印底本）；支离一作羁离，愁颜与衰鬓一作衰颜与愁鬓，又逢春一作去逢春。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷二七三"
+    }
+  ]
+},
+{
+  "id": "daishulun-biezhenggu",
+  "title": "别郑谷",
+  "poetId": "daishulun",
+  "genre": "七言绝句",
+  "themes": [
+    "送别怀人",
+    "爱情与友情"
+  ],
+  "text": "朝阳斋前桃李树，手栽清荫接比邻。\n明年此地看花发，愁向东风忆故人。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "借手栽桃李预写来年花发忆别之愁，送别而不作悲声。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二七四（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷二七四"
+    }
+  ]
+},
+// ═══════════ 张籍 ═══════════
+{
+  "id": "zhangji-ganchun",
+  "title": "感春",
+  "poetId": "zhangji",
+  "genre": "七言绝句",
+  "themes": [
+    "咏怀",
+    "人生感悟"
+  ],
+  "text": "远客悠悠任病身，谢家池上又逢春。\n明年各自东西去，此地看花是别人。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "病中逢春，预想来年花前已各奔东西，「此地看花是别人」语淡而情悲。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷三八六（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷三八六"
+    }
+  ]
+},
+{
+  "id": "zhangji-faxiongsidonglou",
+  "title": "法雄寺东楼",
+  "poetId": "zhangji",
+  "genre": "七言绝句",
+  "themes": [
+    "咏史怀古"
+  ],
+  "text": "汾阳旧宅今为寺，犹有当时歌舞楼。\n四十年来车马绝，古槐深巷暮蝉愁。",
+  "date": {
+    "note": "约汾阳王郭子仪卒（781）四十年后作"
+  },
+  "place": {
+    "loc": "changan",
+    "uncertain": true
+  },
+  "background": "郭子仪汾阳旧宅变为佛寺，四十年间车马绝迹，以古槐暮蝉写盛衰之感。",
+  "credibility": {
+    "date": "C",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷三八六（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷三八六"
+    }
+  ]
+},
+// ═══════════ 刘皂 ═══════════
+{
+  "id": "liuzao-dusanggan",
+  "title": "渡桑干",
+  "poetId": "liuzao",
+  "genre": "七言绝句",
+  "themes": [
+    "思乡思亲"
+  ],
+  "text": "客舍并州数十霜，归心日夜忆咸阳。\n无端又渡桑乾水，却望并州似故乡。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "客居并州十年，反把他乡认作故乡，一「却」字写尽归思之无奈。此诗《全唐诗》题刘皂作，题下注「一作贾岛诗」，作者归属存疑。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "B"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷四七二（维基文库影印底本，题《旅次朔方》，题下注一作贾岛诗）；客舍并州数十霜，通行本多作已十霜；桑乾水通行作桑干水。",
+  "funFact": "刘皂离并州时却说「却望并州似故乡」——他乡，终究熬成了故乡。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "B",
+      "detail": "卷四七二（一作贾岛诗）"
+    }
+  ]
+},
+{
+  "id": "liuzao-changmenyuan1",
+  "title": "长门怨三首·其一",
+  "poetId": "liuzao",
+  "genre": "七言绝句",
+  "themes": [
+    "爱情与友情"
+  ],
+  "text": "雨滴长门秋夜长，愁心和雨到昭阳。\n泪痕不学君恩断，拭却千行更万行。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "《长门怨三首》其一，写宫人夜雨愁思，「泪痕不学君恩断」对比警绝。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷四七二（维基文库影印底本）；雨滴一作泪滴，不学一作不共。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷四七二"
+    }
+  ]
+},
+{
+  "id": "liuzao-changmenyuan3",
+  "title": "长门怨三首·其三",
+  "poetId": "liuzao",
+  "genre": "七言绝句",
+  "themes": [
+    "爱情与友情"
+  ],
+  "text": "蝉鬓慵梳倚帐门，蛾眉不扫惯承恩。\n旁人未必知心事，一面残妆空泪痕。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "《长门怨三首》其三，失宠宫人无心梳妆，「旁人未必知心事」写深宫心事之无人可诉。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷四七二（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷四七二"
+    }
+  ]
+},
+// ═══════════ 张仲素 ═══════════
+{
+  "id": "zhangzhongsu-chunguisi",
+  "title": "春闺思",
+  "poetId": "zhangzhongsu",
+  "genre": "五言绝句",
+  "themes": [
+    "爱情与友情"
+  ],
+  "text": "袅袅城边柳，青青陌上桑。\n提笼忘采叶，昨夜梦渔阳。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "采桑女子因昨夜梦见渔阳征人而忘采叶，不言思而思之深婉已极。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷三六七（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷三六七"
+    }
+  ]
+},
+// ═══════════ 窦巩 ═══════════
+{
+  "id": "dougong-luozhong",
+  "title": "洛中即事",
+  "poetId": "dougong",
+  "genre": "七言绝句",
+  "themes": [
+    "咏史怀古"
+  ],
+  "text": "高梧叶尽鸟巢空，洛水潺湲夕照中。\n寂寂天桥车马绝，寒鸦飞入上阳宫。",
+  "date": {
+    "note": "系年无考"
+  },
+  "place": {
+    "loc": "luoyang"
+  },
+  "background": "写洛阳上阳宫荒废之景，寒鸦飞入宫墙，兴亡之感尽在不言中。",
+  "credibility": {
+    "date": "D",
+    "place": "A",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二七一（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷二七一"
+    }
+  ]
+},
+// ═══════════ 陈羽 ═══════════
+{
+  "id": "chenyu-wuchenglangu",
+  "title": "吴城览古",
+  "poetId": "chenyu",
+  "genre": "七言绝句",
+  "themes": [
+    "咏史怀古"
+  ],
+  "text": "吴王旧国水烟空，香径无人兰叶红。\n春色似怜歌舞地，年年先发馆娃宫。",
+  "date": {
+    "note": "系年无考"
+  },
+  "place": {
+    "loc": "suzhou",
+    "uncertain": true,
+    "note": "吴城故址在苏州一带"
+  },
+  "background": "写吴宫故地春色如旧、人事已非，以「春色似怜」拟人写怀古之思。",
+  "credibility": {
+    "date": "D",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷三四八（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷三四八"
+    }
+  ]
+},
+// ═══════════ 独孤及 ═══════════
+{
+  "id": "duguji-hezengyuan",
+  "title": "和赠远",
+  "poetId": "duguji",
+  "genre": "七言古诗",
+  "themes": [
+    "爱情与友情",
+    "人生感悟"
+  ],
+  "text": "忆得去年春风至，中庭桃李映琐窗。\n美人挟瑟对芳树，玉颜亭亭与花双。\n今年新花如旧时，去年美人不在兹。\n借问离居恨深浅，祗应独有庭花知。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "以去年花前美人对照今年花开人杳，「祗应独有庭花知」写离恨无人可诉。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二四七（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷二四七"
+    }
+  ]
+},
+// ═══════════ 白居易 ═══════════
+{
+  "id": "baijuyi-hougongci",
+  "title": "后宫词·其一",
+  "poetId": "baijuyi",
+  "genre": "七言绝句",
+  "themes": [
+    "爱情与友情"
+  ],
+  "text": "泪湿罗巾梦不成，夜深前殿按歌声。\n红颜未老恩先断，斜倚薰笼坐到明。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "《后宫词》二首其一，写宫人失宠之怨，「红颜未老恩先断」语浅而痛深。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷四四四（维基文库影印底本）；薰笼一作熏笼。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷四四四"
+    }
+  ]
+},
+// ═══════════ 船子德诚 ═══════════
+{
+  "id": "chuanzi-bozhaoge",
+  "title": "拨棹歌·其一",
+  "poetId": "chuanzi",
+  "genre": "禅偈",
+  "themes": [
+    "山水田园",
+    "人生感悟"
+  ],
+  "text": "千尺丝纶直下垂，一波才动万波随。\n夜静水寒鱼不食，满船空载月明归。",
+  "date": {
+    "note": "系年无考"
+  },
+  "place": {
+    "uncertain": true,
+    "note": "华亭（今上海松江）吴江畔"
+  },
+  "background": "船子德诚和尚《拨棹歌》其一（世称船子和尚偈），以垂钓喻参禅，「满船空载月明归」空灵澈悟，为禅偈名篇。",
+  "credibility": {
+    "date": "D",
+    "place": "C",
+    "text": "B"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《景德传灯录》卷十四德诚传（《大正藏》本）及《五灯会元》卷五；鱼不食一作鱼不饵。",
+  "sources": [
+    {
+      "source": "djdl",
+      "credibility": "B",
+      "detail": "卷十四·德诚传"
     }
   ]
 }

@@ -46,6 +46,34 @@ export const poemsOfPoet = (poetId: string): Poem[] =>
 export const poetsOfSchool = (school: string): Poet[] =>
   POETS.filter((p) => p.school?.includes(school) || p.style?.includes(school));
 
+/**
+ * 事件文字中点名的诗作（本诗人 + 跨作者）。
+ * 用于诗人事件面板「相关诗作」链接：生平轨迹明确记载了某诗即给出跳转入口。
+ * 跨作者命中须保守：仅当事件文字中同时出现该作者姓名（如「韩愈赠《早春》诗」）才链接，
+ * 避免同名异诗误配（如杜甫事件提及自己未收录的《遣怀》误链到杜牧《遣怀》）。
+ */
+export function poemsMentionedInEvent(event: PoetEvent, ownerPoetId: string): Poem[] {
+  const text = `${event.label}${event.detail}`;
+  const titles = [...text.matchAll(/《([^》]{2,24})》/g)].map((m) => m[1]);
+  if (!titles.length) return [];
+  const matchTitle = (title: string, t: string) =>
+    title === t ||
+    title.startsWith(`${t}·`) ||
+    title.startsWith(`${t}（`) ||
+    title.startsWith(t) ||
+    title.endsWith(t);
+  const out: Poem[] = [];
+  for (const t of titles) {
+    for (const pm of POEMS) {
+      if (!matchTitle(pm.title, t)) continue;
+      if (out.some((x) => x.id === pm.id)) continue;
+      if (pm.poetId !== ownerPoetId && !text.includes(POET_BY_ID.get(pm.poetId)?.name ?? '')) continue;
+      out.push(pm);
+    }
+  }
+  return out;
+}
+
 /** 诗歌年份（确定性优先；区间取中点；待考返回 null） */
 export function poemBestYear(p: Poem): number | null {
   if (p.date?.year) return p.date.year;
@@ -197,6 +225,12 @@ export function searchAll(q: string): SearchHit[] {
       });
     }
   }
+  // 地点先于诗歌：搜「长安」等高频地名词时，地点入口不应被诗句命中挤出前 12 条
+  for (const l of LOCATIONS) {
+    if (match(l.name) || match(l.modern) || (l.aliases ?? []).some(match)) {
+      hits.push({ group: 'loc', id: l.id, title: l.name, subtitle: l.modern });
+    }
+  }
   for (const p of POEMS) {
     if (match(p.title)) {
       const poet = POET_BY_ID.get(p.poetId);
@@ -214,11 +248,6 @@ export function searchAll(q: string): SearchHit[] {
         group: 'poem', id: p.id, title: `《${p.title}》`,
         subtitle: `${poet?.name ?? ''}${line ? ` · 「${line}」` : ''}`,
       });
-    }
-  }
-  for (const l of LOCATIONS) {
-    if (match(l.name) || match(l.modern) || (l.aliases ?? []).some(match)) {
-      hits.push({ group: 'loc', id: l.id, title: l.name, subtitle: l.modern });
     }
   }
   for (const e of EVENTS) {

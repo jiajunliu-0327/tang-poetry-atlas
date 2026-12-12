@@ -14,7 +14,7 @@ export interface Meeting {
   loc?: string;
   label: string;
   evidence: string;
-  funFact?: string; // 趣谈花絮
+  funFact?: string; // 彩蛋（亦取「喝彩」之意）
   credibility: 'A' | 'B' | 'C' | 'D';
   sources: Ref[];
 }
@@ -170,5 +170,16 @@ export const MEETINGS: Meeting[] = [
     evidence: '贾岛骑驴得句“僧敲月下门”，与韩愈车骑相逢于长安，韩愈为定“敲”字。此典故或属传说。',
     credibility: 'C',
     sources: REFS(R('tccz', 'C', '贾岛条'), R('xts', 'B', '贾岛传')),
+  },
+  {
+    id: 'm-zuyong-wangwei-changan',
+    poets: ['zuyong', 'wangwei'],
+    year: 735,
+    yearUncertain: true,
+    loc: 'changan',
+    label: '祖咏与王维长安交游',
+    evidence: '约开元中祖咏客长安，与王维交游，王维有《喜祖三至留宿》。',
+    credibility: 'B',
+    sources: REFS(R('wmjz', 'B', '喜祖三至留宿')),
   },
 ];

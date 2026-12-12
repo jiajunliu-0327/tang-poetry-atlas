@@ -127,4 +127,24 @@ export const SOURCES: Record<string, SourceRecord> = {
     author: '闻一多',
     note: '杜甫生平考证的重要学术论著（李杜交游考）',
   },
+  tongxing: {
+    id: 'tongxing',
+    title: '通行选本与蒙学读物',
+    author: '佚名',
+    note: '《劝学》《夜宿山寺》等旧题唐诗的通行出处；作者归属存疑，引用时可信度一律标 D',
+  },
+  qtw: {
+    id: 'qtw',
+    title: '《全唐文》',
+    author: '清·董诰等编',
+    edition: '中华书局影印本',
+    note: '唐文总集，骈文与序体文献（如《滕王阁序》）的主要依据',
+  },
+  djdl: {
+    id: 'djdl',
+    title: '《景德传灯录》',
+    author: '北宋·释道原',
+    edition: '《大正藏》本',
+    note: '禅宗灯录，唐代禅僧传记与偈颂（如船子德诚）的主要依据',
+  },
 };

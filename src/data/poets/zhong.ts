@@ -1394,5 +1394,564 @@ export const ZHONG_POETS: Poet[] = [
       ]
     }
   ]
+},
+{
+  "id": "cuihu",
+  "name": "崔护",
+  "zi": "殷功",
+  "native": "博陵（今河北定州一带）人",
+  "school": "无固定流派",
+  "style": "清丽婉转",
+  "status": "贞元进士，官至岭南节度使",
+  "intro": "博陵人。生卒年不详（一说772—846，卒年考订或在大和四五年之际）。贞元十二年（796）进士，大和三年（829）为京兆尹、岭南节度使。《题都城南庄》载《本事诗》，“人面桃花”传为美谈。",
+  "representative": [
+    "题都城南庄"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷三六八"
+    },
+    {
+      "source": "tsjs",
+      "credibility": "B",
+      "detail": "卷四〇·崔护条"
+    }
+  ],
+  "events": [
+    {
+      "id": "cuihu-e1",
+      "label": "进士及第",
+      "year": 796,
+      "loc": "changan",
+      "kind": "exam",
+      "detail": "贞元十二年进士及第。",
+      "credibility": "A",
+      "sources": [
+        {
+          "source": "tsjs",
+          "credibility": "A",
+          "detail": "卷四〇·崔护条"
+        }
+      ]
+    },
+    {
+      "id": "cuihu-e2",
+      "label": "岭南节度使",
+      "year": 829,
+      "loc": "guangzhou",
+      "kind": "office",
+      "detail": "大和三年为京兆尹，同年七月任岭南节度使，卒于任上。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "jts",
+          "credibility": "B",
+          "detail": "文宗本纪"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "yanzhenqing",
+  "name": "颜真卿",
+  "zi": "清臣",
+  "born": 709,
+  "died": 784,
+  "native": "京兆万年（今陕西西安）人",
+  "birthplaceLoc": "changan",
+  "deathplaceLoc": "caizhou",
+  "school": "书法大家，不以诗派名",
+  "style": "刚健沉郁",
+  "status": "唐代名臣、书法大家",
+  "intro": "京兆万年人，祖籍琅邪临沂。开元二十二年（734）进士。安史之乱中守平原，河北十七郡响应。兴元元年（784）宣慰李希烈军，被缢杀于蔡州。书法世称“颜体”，与柳公权并称“颜柳”。",
+  "representative": [
+    "劝学"
+  ],
+  "sources": [
+    {
+      "source": "jts",
+      "credibility": "A",
+      "detail": "卷一二八·颜真卿传"
+    },
+    {
+      "source": "xts",
+      "credibility": "A",
+      "detail": "卷一五三·颜真卿传"
+    }
+  ],
+  "events": [
+    {
+      "id": "yanzhenqing-e1",
+      "label": "出生",
+      "year": 709,
+      "loc": "changan",
+      "kind": "birth",
+      "detail": "景龙三年生于京兆万年。",
+      "credibility": "A",
+      "sources": [
+        {
+          "source": "jts",
+          "credibility": "A",
+          "detail": "卷一二八·颜真卿传"
+        }
+      ]
+    },
+    {
+      "id": "yanzhenqing-e2",
+      "label": "进士及第",
+      "year": 734,
+      "loc": "changan",
+      "kind": "exam",
+      "detail": "开元二十二年进士及第。",
+      "credibility": "A",
+      "sources": [
+        {
+          "source": "jts",
+          "credibility": "A",
+          "detail": "卷一二八·颜真卿传"
+        }
+      ]
+    },
+    {
+      "id": "yanzhenqing-e3",
+      "label": "守平原抗安史",
+      "year": 755,
+      "loc": "pingyuan",
+      "kind": "war",
+      "detail": "天宝十四载为平原太守，安史乱起首举义旗，河北十七郡响应。",
+      "credibility": "A",
+      "sources": [
+        {
+          "source": "zztj",
+          "credibility": "A",
+          "detail": "卷二一七"
+        }
+      ]
+    },
+    {
+      "id": "yanzhenqing-e4",
+      "label": "殉难蔡州",
+      "year": 784,
+      "loc": "caizhou",
+      "kind": "death",
+      "detail": "兴元元年奉使宣慰李希烈军，被缢杀于蔡州。",
+      "credibility": "A",
+      "sources": [
+        {
+          "source": "jts",
+          "credibility": "A",
+          "detail": "卷一二八·颜真卿传"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "lishe",
+  "name": "李涉",
+  "hao": "清溪子",
+  "native": "洛阳（今河南洛阳）人",
+  "school": "无固定流派",
+  "style": "词意卓荦，长篇叙事如行云流水",
+  "status": "元和、太和间诗人，世称李博士",
+  "intro": "自号清溪子，洛阳人。生卒年不详。早岁与弟李渤隐于庐山白鹿洞。元和六年（811）贬峡州司仓参军，滞峡十年。存诗一卷，《题鹤林寺僧舍》传诵尤广。",
+  "representative": [
+    "题鹤林寺僧舍"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷四七七"
+    },
+    {
+      "source": "tccz",
+      "credibility": "B",
+      "detail": "卷五·李涉条"
+    }
+  ],
+  "events": [
+    {
+      "id": "lishe-e1",
+      "label": "贬峡州司仓参军",
+      "year": 811,
+      "loc": "xiazhou",
+      "kind": "exile",
+      "detail": "元和六年因言事获罪，贬峡州司仓参军，滞峡十年。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "tccz",
+          "credibility": "B",
+          "detail": "卷五·李涉条"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "liuzao",
+  "name": "刘皂",
+  "native": "籍贯不详",
+  "school": "无固定流派",
+  "style": "清浅自然",
+  "status": "中唐诗人，存诗五首",
+  "intro": "生卒年不详，约贞元间在世。存诗五首，《渡桑干》《长门怨》传诵。",
+  "representative": [
+    "渡桑干"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "B",
+      "detail": "刘皂小传"
+    }
+  ],
+  "events": []
+},
+{
+  "id": "lvwen",
+  "name": "吕温",
+  "zi": "和叔",
+  "born": 772,
+  "died": 811,
+  "native": "河中（今山西永济）人",
+  "birthplaceLoc": "puzhou",
+  "deathplaceLoc": "hengzhou",
+  "school": "无固定流派",
+  "style": "俊拔雄赡",
+  "status": "贞元进士，曾使吐蕃",
+  "intro": "河中府人。贞元十四年（798）进士，与柳宗元、刘禹锡交游。元和三年（808）出使吐蕃被留。元和六年（811）卒于衡州刺史任。",
+  "representative": [
+    "读小弟诗有感"
+  ],
+  "sources": [
+    {
+      "source": "jts",
+      "credibility": "B",
+      "detail": "卷一三七·吕温传"
+    },
+    {
+      "source": "xts",
+      "credibility": "B",
+      "detail": "卷一六〇·吕温传"
+    }
+  ],
+  "events": [
+    {
+      "id": "lvwen-e1",
+      "label": "出生",
+      "year": 772,
+      "loc": "puzhou",
+      "kind": "birth",
+      "detail": "大历七年生于河中府。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "jts",
+          "credibility": "B",
+          "detail": "卷一三七·吕温传"
+        }
+      ]
+    },
+    {
+      "id": "lvwen-e2",
+      "label": "进士及第",
+      "year": 798,
+      "loc": "changan",
+      "kind": "exam",
+      "detail": "贞元十四年进士及第。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "jts",
+          "credibility": "B",
+          "detail": "卷一三七·吕温传"
+        }
+      ]
+    },
+    {
+      "id": "lvwen-e3",
+      "label": "出使吐蕃被留",
+      "year": 808,
+      "yearUncertain": true,
+      "kind": "exile",
+      "detail": "元和三年以侍御史副张荐使吐蕃，被留经年。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "jts",
+          "credibility": "B",
+          "detail": "卷一三七·吕温传"
+        }
+      ]
+    },
+    {
+      "id": "lvwen-e4",
+      "label": "卒于衡州",
+      "year": 811,
+      "loc": "hengzhou",
+      "kind": "death",
+      "detail": "元和六年卒于衡州刺史任，年四十。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "jts",
+          "credibility": "B",
+          "detail": "卷一三七·吕温传"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "zhangzhongsu",
+  "name": "张仲素",
+  "zi": "绘之",
+  "native": "不详（一说河间人）",
+  "school": "无固定流派",
+  "style": "婉丽工致",
+  "status": "贞元进士，官至中书舍人",
+  "intro": "生卒年不详，约贞元元和间在世。贞元十四年（798）进士，与吕温同榜。官至中书舍人。",
+  "representative": [
+    "春闺思"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "B",
+      "detail": "张仲素小传"
+    }
+  ],
+  "events": [
+    {
+      "id": "zhangzhongsu-e1",
+      "label": "进士及第",
+      "year": 798,
+      "loc": "changan",
+      "kind": "exam",
+      "detail": "贞元十四年进士及第。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "qts",
+          "credibility": "B",
+          "detail": "张仲素小传"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "dougong",
+  "name": "窦巩",
+  "zi": "友封",
+  "native": "扶风平陵（今陕西咸阳西北）人",
+  "school": "无固定流派",
+  "style": "清雅有致",
+  "status": "元和进士",
+  "intro": "生卒年不详，约贞元大和间在世。窦氏五兄弟皆有文名，世称「窦氏五龙」。元和二年（807）进士。",
+  "representative": [
+    "洛中即事"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "B",
+      "detail": "窦巩小传"
+    }
+  ],
+  "events": [
+    {
+      "id": "dougong-e1",
+      "label": "进士及第",
+      "year": 807,
+      "loc": "changan",
+      "kind": "exam",
+      "detail": "元和二年进士及第。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "qts",
+          "credibility": "B",
+          "detail": "窦巩小传"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "chenyu",
+  "name": "陈羽",
+  "native": "江东（今江苏南部）人",
+  "school": "无固定流派",
+  "style": "清远疏朗",
+  "status": "贞元进士，与韩愈同榜",
+  "intro": "生卒年不详。贞元八年（792）进士，与韩愈、李观等同榜，时号「龙虎榜」。",
+  "representative": [
+    "吴城览古"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "B",
+      "detail": "陈羽小传"
+    }
+  ],
+  "events": [
+    {
+      "id": "chenyu-e1",
+      "label": "进士及第",
+      "year": 792,
+      "loc": "changan",
+      "kind": "exam",
+      "detail": "贞元八年进士及第，与韩愈同榜。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "qts",
+          "credibility": "B",
+          "detail": "陈羽小传"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "duguji",
+  "name": "独孤及",
+  "zi": "至之",
+  "born": 725,
+  "died": 777,
+  "native": "河南洛阳人",
+  "birthplaceLoc": "luoyang",
+  "deathplaceLoc": "changzhou",
+  "school": "古文运动先驱",
+  "style": "为文尚古，诗亦雄健",
+  "status": "古文运动先驱，世称独孤常州",
+  "intro": "洛阳人。天宝末登进士第。历官至常州刺史，世称独孤常州。为韩柳古文运动先驱。大历十二年（777）卒。",
+  "representative": [
+    "和赠远"
+  ],
+  "sources": [
+    {
+      "source": "xts",
+      "credibility": "B",
+      "detail": "卷一六二·独孤及传"
+    }
+  ],
+  "events": [
+    {
+      "id": "duguji-e1",
+      "label": "出生",
+      "year": 725,
+      "loc": "luoyang",
+      "kind": "birth",
+      "detail": "开元十三年生于洛阳。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "xts",
+          "credibility": "B",
+          "detail": "卷一六二·独孤及传"
+        }
+      ]
+    },
+    {
+      "id": "duguji-e2",
+      "label": "进士及第",
+      "year": 751,
+      "yearUncertain": true,
+      "loc": "changan",
+      "kind": "exam",
+      "detail": "约天宝末登进士第。",
+      "credibility": "C",
+      "sources": [
+        {
+          "source": "xts",
+          "credibility": "C",
+          "detail": "卷一六二·独孤及传"
+        }
+      ]
+    },
+    {
+      "id": "duguji-e3",
+      "label": "卒于常州",
+      "year": 777,
+      "loc": "changzhou",
+      "kind": "death",
+      "detail": "大历十二年卒于常州刺史任，年五十三。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "xts",
+          "credibility": "B",
+          "detail": "卷一六二·独孤及传"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "shijianwu",
+  "name": "施肩吾",
+  "zi": "希圣",
+  "native": "睦州分水（今浙江桐庐西北）人",
+  "school": "无固定流派",
+  "style": "清俊自然",
+  "status": "元和进士，后隐西山",
+  "intro": "生卒年不详。元和十五年（820）进士，后隐居洪州西山修道，号栖真子。",
+  "representative": [
+    "夜笛词"
+  ],
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "B",
+      "detail": "施肩吾小传"
+    }
+  ],
+  "events": [
+    {
+      "id": "shijianwu-e1",
+      "label": "进士及第",
+      "year": 820,
+      "loc": "changan",
+      "kind": "exam",
+      "detail": "元和十五年进士及第。",
+      "credibility": "B",
+      "sources": [
+        {
+          "source": "qts",
+          "credibility": "B",
+          "detail": "施肩吾小传"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "chuanzi",
+  "name": "船子德诚",
+  "hao": "船子和尚",
+  "native": "不详",
+  "school": "禅宗",
+  "style": "禅偈自然，机锋淡远",
+  "status": "唐代禅僧",
+  "intro": "生卒年不详，约元和至会昌间在世。药山惟俨弟子，后隐居华亭（今上海松江）吴江畔泛舟度日，世称船子和尚。《拨棹歌》传世，「满船空载月明归」传诵。",
+  "representative": [
+    "船子和尚偈"
+  ],
+  "sources": [
+    {
+      "source": "djdl",
+      "credibility": "B",
+      "detail": "卷十四·船子德诚"
+    }
+  ],
+  "events": []
 }
 ];

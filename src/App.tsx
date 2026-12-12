@@ -47,6 +47,10 @@ const DEFAULT_LAYERS = ['circuits', 'territory', 'cities', 'rivers', 'mountains'
 
 export default function App() {
   const [view, setView] = useState<View>({ kind: 'none' });
+  const viewRef = useRef<View>(view);
+  /** 面板导航栈（回退用）；长度经 state 暴露以驱动按钮显隐 */
+  const histRef = useRef<View[]>([]);
+  const [histLen, setHistLen] = useState(0);
   const [year, setYearState] = useState(618); // 默认从唐朝建立之年起
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState(1);
@@ -74,6 +78,58 @@ export default function App() {
     // 年度诗歌视图打开时，时间轴拖动要同步切换面板所展示的年份
     setView((v) => (v.kind === 'year' ? { kind: 'year', year: y } : v));
   }, []);
+
+  useEffect(() => {
+    viewRef.current = view;
+  }, [view]);
+
+  const pushHist = useCallback((v: View) => {
+    histRef.current = [...histRef.current, v];
+    setHistLen(histRef.current.length);
+  }, []);
+  const popHist = useCallback((): View | undefined => {
+    const h = histRef.current;
+    if (!h.length) return undefined;
+    const top = h[h.length - 1];
+    histRef.current = h.slice(0, -1);
+    setHistLen(histRef.current.length);
+    return top;
+  }, []);
+
+  /** 回退到上一个面板（不产生新的历史记录）；返回是否成功 */
+  const goBack = useCallback(() => {
+    const prev = popHist();
+    if (!prev) return;
+    setView(prev);
+    if (prev.kind === 'year') {
+      setYearState(prev.year);
+      mapCtrl.setYear(prev.year);
+    }
+    if (prev.kind === 'heat') {
+      // 热力视图回退时无需重建，面板按当前筛选重新渲染即可
+    }
+  }, [popHist]);
+
+  /** 关闭面板：清空导航栈 */
+  const closePanel = useCallback(() => {
+    histRef.current = [];
+    setHistLen(0);
+    if (viewRef.current.kind === 'year') mapCtrl.setYearMode(false);
+    if (viewRef.current.kind === 'heat') mapCtrl.clearHeat();
+    setView({ kind: 'none' });
+  }, []);
+
+  /** 打开年度诗歌视图：退出诗人轨迹模式（停止播放、清除轨迹与生卒带），时间轴恢复全局自由拖动 */
+  const enterYearView = useCallback((y: number) => {
+    if (viewRef.current.kind !== 'none') pushHist(viewRef.current);
+    updatePlayback({ playing: false, poetId: null, idx: 0 });
+    setTrails([]);
+    mapCtrl.clearTrails();
+    mapCtrl.renderMeeting(null);
+    setYearState(y);
+    mapCtrl.setYear(y);
+    setView({ kind: 'year', year: y });
+  }, [updatePlayback, pushHist]);
 
   // ── 全局时间轴播放（副作用统一由下方 year 同步 effect 处理，updater 保持纯函数） ──
   useEffect(() => {
@@ -142,6 +198,8 @@ export default function App() {
   const resetAll = useCallback(() => {
     setPlaying(false);
     updatePlayback({ playing: false, poetId: null, idx: 0 });
+    histRef.current = [];
+    setHistLen(0);
     setView({ kind: 'none' });
     mapCtrl.setYearMode(false);
     mapCtrl.clearHeat();
@@ -173,14 +231,15 @@ export default function App() {
 
   // ── 打开视图（含地图副作用） ──
   const open = useCallback((v: View) => {
+    // 压栈当前面板（供回退）；同面板重复打开不压栈
+    const prev = viewRef.current;
+    const samePanel = prev.kind === v.kind && (v as { id?: string }).id === (prev as { id?: string }).id;
+    if (prev.kind !== 'none' && !samePanel) pushHist(prev);
     // 关闭上一个视图的地图模式
-    setView((prev) => {
-      if (prev.kind === 'year' && v.kind !== 'year') mapCtrl.setYearMode(false);
-      if (prev.kind === 'heat' && v.kind !== 'heat' && v.kind !== 'heatDetail') {
-        mapCtrl.clearHeat();
-      }
-      return prev;
-    });
+    if (prev.kind === 'year' && v.kind !== 'year') mapCtrl.setYearMode(false);
+    if (prev.kind === 'heat' && v.kind !== 'heat' && v.kind !== 'heatDetail') {
+      mapCtrl.clearHeat();
+    }
     setView(v);
     switch (v.kind) {
       case 'poet': {
@@ -240,7 +299,7 @@ export default function App() {
       default:
         break;
     }
-  }, [updatePlayback]);
+  }, [updatePlayback, pushHist]);
 
   // ── 图层切换 ──
   const toggleLayer = useCallback((name: string) => {
@@ -267,6 +326,7 @@ export default function App() {
   const playTrail = useCallback((poetId: string) => {
     const poet = getPoet(poetId);
     if (!poet) return;
+    setPlaying(false); // 进入诗人轨迹播放时，停止全局时间轴播放，避免双向驱动冲突
     const item = { poetId, name: poet.name, color: '#a83a2b' };
     setTrails([item]);
     mapCtrl.showTrails([item], { nodes: 'cursor' });
@@ -327,16 +387,16 @@ export default function App() {
 
   // ── 面板 ──
   const panel = useMemo(() => {
-    const close = () => {
-      if (view.kind === 'year') mapCtrl.setYearMode(false);
-      if (view.kind === 'heat') mapCtrl.clearHeat();
-      setView({ kind: 'none' });
-    };
     const frame = (title: string, content: React.ReactNode) => (
       <aside className="side-panel">
         <div className="panel-top">
           <span className="panel-caption">{title}</span>
-          <button className="panel-close" onClick={close} title="关闭">×</button>
+          <div className="panel-top-actions">
+            {histLen > 0 && (
+              <button className="panel-back" onClick={goBack} title="回退到上一个界面">◀ 回退</button>
+            )}
+            <button className="panel-close" onClick={closePanel} title="关闭">×</button>
+          </div>
         </div>
         {content}
       </aside>
@@ -439,7 +499,7 @@ export default function App() {
       default:
         return null;
     }
-  }, [view, trails, playback, compareSel, heatPeriod, open, playTrail, jumpTrail, updatePlayback, setYear, showCompareTrails]);
+  }, [view, trails, playback, compareSel, heatPeriod, open, playTrail, jumpTrail, updatePlayback, setYear, showCompareTrails, goBack, closePanel, histLen]);
 
   const territoryPeriod = TERRITORY_PERIODS.find((p) => year >= p.start && year <= p.end);
   const emperor = emperorOfYear(year);
@@ -490,7 +550,7 @@ export default function App() {
     <div className="app-root" ref={rootRef}>
       <Header
         onOpen={open}
-        onShowYear={(y) => open({ kind: 'year', year: y })}
+        onShowYear={enterYearView}
         onToggleCompare={() => open(view.kind === 'compare' ? { kind: 'none' } : { kind: 'compare' })}
         onToggleHeat={() => open(view.kind === 'heat' ? { kind: 'none' } : { kind: 'heat' })}
         onToggleRelations={() => open(view.kind === 'relations' ? { kind: 'none' } : { kind: 'relations' })}
@@ -537,7 +597,7 @@ export default function App() {
         onTogglePlay={() => setPlaying((p) => !p)}
         speed={speed}
         onSpeed={setSpeed}
-        onShowYear={(y) => open({ kind: 'year', year: y })}
+        onShowYear={enterYearView}
         lifespan={lifespan}
         onPoetScrub={snapToPoetYear}
       />

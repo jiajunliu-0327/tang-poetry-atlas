@@ -90,7 +90,7 @@ export interface PoetEvent {
   kind: PoetEventKind;
   detail: string;
   credibility: Cred;
-  funFact?: string; // 趣谈花絮
+  funFact?: string; // 彩蛋（亦取「喝彩」之意）
   sources: Ref[];
 }
 
@@ -111,7 +111,7 @@ export interface Poet {
   style?: string; // 创作风格
   status?: string; // 历史地位
   intro?: string;
-  funFact?: string; // 趣谈花絮
+  funFact?: string; // 彩蛋（亦取「喝彩」之意）
   representative?: string[];
   sources: Ref[];
   events: PoetEvent[];
@@ -147,7 +147,7 @@ export interface Poem {
   credibility: { date: Cred; place: Cred; text: Cred };
   textVerified?: boolean; // 文本是否已对照原始文献核校
   variantNote?: string; // 版本异文说明
-  funFact?: string; // 趣谈花絮（雅谑，与学术内容严格分开展示）
+  funFact?: string; // 彩蛋（亦取「喝彩」之意；雅谑，与学术内容严格分开展示）
   sources: Ref[];
 }
 

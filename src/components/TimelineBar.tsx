@@ -135,7 +135,7 @@ export function TimelineBar({ year, onYearChange, playing, onTogglePlay, speed, 
         </div>
         <div className="tl-note">
           {lifespan
-            ? `${lifespan.name}（${lifespan.born ?? '?'}—${lifespan.died ?? '?'}）· 拖动时间轴可磁吸跳转到最近的人生节点`
+            ? `${lifespan.name}（${lifespan.born ?? '?'}—${lifespan.died ?? '?'}）· 拖动时间轴可磁吸跳转到最近的人生节点 · 点「📜 年度诗歌」退出诗人时间轴`
             : (() => {
                 const emp = emperorOfYear(year);
                 return `${emp?.title ?? ''} · ${emp?.reign ?? ''}｜${territoryForYearNote(year)}｜拖动时间轴或点击刻度跳转年份`;

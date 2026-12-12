@@ -190,6 +190,14 @@ export const LOCATIONS: HistLoc[] = [
   { id: 'nanyang', name: '南阳', modern: '今河南南阳', lon: 112.53, lat: 32.99, kind: 'zhou', rank: 3, circuit: '山南道', aliases: ['邓州'] },
   { id: 'lanxi', name: '兰溪', modern: '今浙江兰溪', lon: 119.47, lat: 29.21, kind: 'county', rank: 3, circuit: '江南道' },
   { id: 'yichun', name: '宜春', modern: '今江西宜春', lon: 114.39, lat: 27.8, kind: 'zhou', rank: 3, circuit: '江南道', aliases: ['袁州'] },
+  { id: 'yuanju', name: '冤句', modern: '今山东菏泽西南', lon: 115.36, lat: 35.1, kind: 'county', rank: 3, circuit: '河南道', aliases: ['冤句县'], note: '曹州冤句县故城位置学界有争议，此处按通行说法（今菏泽市牡丹区西南一带）', cred: 'C' },
+  { id: 'langhugu', name: '狼虎谷', modern: '今山东济南莱芜区西南', lon: 117.5, lat: 36.12, kind: 'site', rank: 3, circuit: '河南道', note: '泰山东麓山谷，黄巢败死处；具体位置有争议，按通行说法（今莱芜区西南）', cred: 'C' },
+  { id: 'zanhuang', name: '赞皇', modern: '今河北赞皇', lon: 114.39, lat: 37.66, kind: 'county', rank: 3, circuit: '河北道', aliases: ['赞皇县'] },
+  { id: 'pingyuan', name: '平原', modern: '今山东德州东', lon: 116.58, lat: 37.34, kind: 'zhou', rank: 3, circuit: '河北道', aliases: ['德州', '平原郡'], note: '唐德州平原郡治所，今德州市陵城区一带', cred: 'C' },
+  { id: 'caizhou', name: '蔡州', modern: '今河南汝南', lon: 114.36, lat: 33.01, kind: 'zhou', rank: 2, circuit: '河南道', aliases: ['汝南', '豫州'] },
+  { id: 'luzhouh', name: '庐州', modern: '今安徽合肥', lon: 117.23, lat: 31.82, kind: 'zhou', rank: 2, circuit: '淮南道', aliases: ['合肥'] },
+  { id: 'xinan', name: '新安', modern: '今河南新安', lon: 112.13, lat: 34.73, kind: 'county', rank: 3, circuit: '河南道', aliases: ['新安县'] },
+  { id: 'handan', name: '邯郸', modern: '今河北邯郸', lon: 114.54, lat: 36.63, kind: 'county', rank: 3, circuit: '河北道', aliases: ['邯郸县'] },
 ];
 
 export const LOC_BY_ID: Map<string, HistLoc> = new Map(LOCATIONS.map((l) => [l.id, l]));

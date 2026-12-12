@@ -623,7 +623,7 @@ export class MapController {
         const icon = this.meetingIcon(m, trailColors);
         const mk = L.marker([loc.lat, loc.lon], { icon, zIndexOffset: 950, pane: 'trailPane' });
         mk.bindTooltip(
-          `<b>${m.label}</b><br/>${m.poets.map((p) => this.poetById(p)?.name ?? p).join(' · ')}<br/>${m.year}${m.yearEnd ? '—' + m.yearEnd : ''}年${m.funFact ? `<br/><span class="tip-fun">趣 · ${m.funFact}</span>` : ''}`,
+          `<b>${m.label}</b><br/>${m.poets.map((p) => this.poetById(p)?.name ?? p).join(' · ')}<br/>${m.year}${m.yearEnd ? '—' + m.yearEnd : ''}年${m.funFact ? `<br/><span class="tip-fun">彩 · ${m.funFact}</span>` : ''}`,
           { direction: 'top', opacity: 0.96 }
         );
         mk.addTo(this.groups.trails);
@@ -685,7 +685,7 @@ export class MapController {
     const icon = this.meetingIcon(meeting, colors, currentPoetId);
     const mk = L.marker([loc.lat, loc.lon], { icon, zIndexOffset: 1000, pane: 'trailPane' });
     mk.bindTooltip(
-      `<b>${meeting.label}</b><br/>${meeting.poets.map((p) => this.poetById(p)?.name ?? p).join(' · ')}<br/>${meeting.year}${meeting.yearEnd ? '—' + meeting.yearEnd : ''}年 · 可信度：${CRED_SHORT[meeting.credibility]}${meeting.funFact ? `<br/><span class="tip-fun">趣 · ${meeting.funFact}</span>` : ''}`,
+      `<b>${meeting.label}</b><br/>${meeting.poets.map((p) => this.poetById(p)?.name ?? p).join(' · ')}<br/>${meeting.year}${meeting.yearEnd ? '—' + meeting.yearEnd : ''}年 · 可信度：${CRED_SHORT[meeting.credibility]}${meeting.funFact ? `<br/><span class="tip-fun">彩 · ${meeting.funFact}</span>` : ''}`,
       { direction: 'top', opacity: 0.96 }
     );
     this.meetingMarker = mk.addTo(this.groups.trails);

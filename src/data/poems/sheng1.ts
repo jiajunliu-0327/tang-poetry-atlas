@@ -63,7 +63,7 @@ export const SHENG_POEMS_1: Poem[] = [
   },
   {
     id: 'libai-zengwanglun',
-  funFact: '桃花潭畔一个寻常村人，因送了一程路，被李白写进诗里，自此青史留名——千载之下，人人记得汪伦，却未必记得桃花潭的深浅。',
+  funFact: '桃花潭畔一个寻常村人，因送了一程路，被李白写进诗里，自此青史留名——现如今，人人记得汪伦，亦记得桃花潭的深浅。',
     title: '赠汪伦',
     poetId: 'libai',
     genre: '七言绝句',
@@ -148,7 +148,7 @@ export const SHENG_POEMS_1: Poem[] = [
   },
   {
     id: 'libai-jiangjinjiu',
-    funFact: '嵩山一场对饮，两位座上客被李白写进诗里，自此青史留名——千载之下，人人会背「岑夫子，丹丘生」，却未必知道他们名叫岑勋与元丹丘。',
+    funFact: '嵩山一场对饮，两位座上客被李白写进诗里，自此名垂青史——人人会背「岑夫子，丹丘生」，但却未必知道他们名叫岑勋与元丹丘。',
     title: '将进酒',
     poetId: 'libai',
     genre: '乐府·古体诗',
@@ -250,7 +250,48 @@ export const SHENG_POEMS_1: Poem[] = [
     textVerified: false,
     sources: REFS(R('qts', 'A'), R('lbjz', 'B', '系年'), R('tsjs', 'B', '闻王昌龄左迁龙标遥有此寄条目')),
   },
-
+  {
+    id: 'libai-gulangyuexing',
+    title: '古朗月行',
+    poetId: 'libai',
+    genre: '乐府·五言古诗',
+    themes: ['咏物', '咏怀'],
+    text: '小时不识月，呼作白玉盘。\n又疑瑶台镜，飞在青云端。\n仙人垂两足，桂树作团团。\n白兔捣药成，问言与谁餐。\n蟾蜍蚀圆影，大明夜已残。\n羿昔落九乌，天人清且安。\n阴精此沦惑，去去不足观。\n忧来其如何？凄怆摧心肝。',
+    date: { note: '系年无确载，传统笺注多谓借月蚀讽朝政昏暗' },
+    background: '乐府古题《朗月行》，前半以小儿不识月写童年奇想，后半转蟾蜍蚀月；传统笺注多谓刺玄宗朝政昏暗，亦有纯咏月之说。今小学教材取前四句为节选。',
+    credibility: { date: 'D', place: 'D', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷一六三（维基文库影印底本）；桂树作团团一作桂树何团团，飞在青云端一作白云端，凄怆一作恻怆',
+    sources: REFS(R('qts', 'A', '卷一六三'), R('lbjz', 'B', '笺注'), R('tsjs', 'B', '古朗月行条目')),
+  },
+  {
+    id: 'libai-xiakexing',
+    title: '侠客行',
+    poetId: 'libai',
+    genre: '乐府·五言古诗',
+    themes: ['咏怀', '咏史怀古'],
+    text: '赵客缦胡缨，吴钩霜雪明。\n银鞍照白马，飒沓如流星。\n十步杀一人，千里不留行。\n事了拂衣去，深藏身与名。\n闲过信陵饮，脱剑膝前横。\n将炙啖朱亥，持觞劝侯嬴。\n三杯吐然诺，五岳倒为轻。\n眼花耳热后，意气素霓生。\n救赵挥金槌，邯郸先震惊。\n千秋二壮士，烜赫大梁城。\n纵死侠骨香，不惭世上英。\n谁能书阁下，白首太玄经。',
+    date: { note: '系年无确载' },
+    background: '乐府古题，咏战国信陵君门客朱亥、侯嬴之侠义，抒李白任侠豪情。',
+    credibility: { date: 'D', place: 'D', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷一六二（维基文库影印底本）；吴钩一作吴鈎，闲过一作閒过',
+    funFact: '李白写《侠客行》时不会想到，一千二百年后有个叫金庸的人拿它做了小说名，还把小说里武功秘籍的谜底，藏进了诗的字里行间。',
+    sources: REFS(R('qts', 'A', '卷一六二'), R('lbjz', 'B', '笺注'), R('tsjs', 'B', '侠客行条目')),
+  },
+  {
+    id: 'libai-yesususi',
+    title: '夜宿山寺',
+    poetId: 'libai',
+    genre: '五言绝句',
+    themes: ['登临游览', '咏怀'],
+    text: '危楼高百尺，手可摘星辰。\n不敢高声语，恐惊天上人。',
+    date: { note: '系年无考' },
+    background: '旧题李白作；此诗不见于《李太白集》与《全唐诗》，最早见于宋人记载，南宋洪迈《万首唐人绝句》始题李白，学界多疑非李白作。依传统署名收录，可信度从低。',
+    credibility: { date: 'D', place: 'D', text: 'D' },
+    textVerified: false,
+    sources: REFS(R('tongxing', 'D', '旧题李白《夜宿山寺》，出处与作者存疑')),
+  },
   // ═══════════ 杜甫 ═══════════
   {
     id: 'dufu-chunwang',
@@ -283,7 +324,7 @@ export const SHENG_POEMS_1: Poem[] = [
   },
   {
     id: 'dufu-jueju',
-    title: '绝句（两个黄鹂鸣翠柳）',
+    title: '绝句四首·其三',
     poetId: 'dufu',
     genre: '七言绝句',
     themes: ['山水田园'],
@@ -338,7 +379,7 @@ export const SHENG_POEMS_1: Poem[] = [
     sources: REFS(R('qts', 'A'), R('dpsx', 'B', '卷十')),
   },
   {
-    id: 'dufu-yueye',
+    id: 'dufu-yueyeyishede',
     title: '月夜忆舍弟',
     poetId: 'dufu',
     genre: '五言律诗',
@@ -378,6 +419,7 @@ export const SHENG_POEMS_1: Poem[] = [
     credibility: { date: 'B', place: 'A', text: 'A' },
     textVerified: true,
     variantNote: '文本据维基文库（底本《分门集注杜工部诗》）；茅飞渡江洒江郊，各本或作度江、满江郊',
+    funFact: '我每次读这首诗，读到这句话都会哭。鲁迅先生曾说：「无穷的远方，无数的人们都与我有关。」当秋风起兮，有一个人，他想到的不是自己的冷暖、饥饱，他想到的是天下苍生、黎民百姓。杜甫的眼神是悲悯的，杜甫的世界是宽广的。',
     sources: REFS(R('qts', 'A'), R('dpsx', 'A', '卷十'), R('tsjs', 'B', '茅屋为秋风所破歌条目')),
   },
   {
@@ -452,7 +494,88 @@ export const SHENG_POEMS_1: Poem[] = [
     credibility: { date: 'B', place: 'B', text: 'A' },
     textVerified: true,
     variantNote: '文本据维基文库（底本《全唐诗》卷二一七）',
+    funFact: '杜甫让普通人的生活和情感成为诗的主角，他将「史」写成了「诗」，也将「诗」写成了「史」。',
     sources: REFS(R('qts', 'A', '卷二一七'), R('dpsx', 'B', '卷七'), R('tsjs', 'B', '石壕吏条目')),
+  },
+  {
+    id: 'dufu-xinanli',
+    title: '新安吏',
+    poetId: 'dufu',
+    genre: '五言古诗（新题乐府）',
+    themes: ['社会现实'],
+    text: '客行新安道，喧呼闻点兵。\n借问新安吏，县小更无丁。\n府帖昨夜下，次选中男行。\n中男绝短小，何以守王城。\n肥男有母送，瘦男独伶俜。\n白水暮东流，青山犹哭声。\n莫自使眼枯，收汝泪纵横。\n眼枯即见骨，天地终无情。\n我军取相州，日夕望其平。\n岂意贼难料，归军星散营。\n就粮近故垒，练卒依旧京。\n掘壕不到水，牧马役亦轻。\n况乃王师顺，抚养甚分明。\n送行勿泣血，仆射如父兄。',
+    date: { year: 759 },
+    place: { loc: 'xinan' },
+    background: '乾元二年春自洛阳返华州，经新安道见县吏强征未成丁之中男，作「三吏」之一。',
+    eventIds: ['anshi'],
+    credibility: { date: 'B', place: 'B', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷二一七（维基文库影印底本）。',
+    sources: REFS(R('qts', 'A', '卷二一七'), R('dpsx', 'B', '卷七'), R('tsjs', 'B', '新安吏条目')),
+  },
+  {
+    id: 'dufu-tongguanli',
+    title: '潼关吏',
+    poetId: 'dufu',
+    genre: '五言古诗（新题乐府）',
+    themes: ['社会现实'],
+    text: '士卒何草草，筑城潼关道。\n大城铁不如，小城万丈余。\n借问潼关吏，修关还备胡。\n要我下马行，为我指山隅。\n连云列战格，飞鸟不能逾。\n胡来但自守，岂复忧西都。\n丈人视要处，窄狭容单车。\n艰难奋长戟，万古用一夫。\n哀哉桃林战，百万化为鱼。\n请嘱防关将，慎勿学哥舒。',
+    date: { year: 759 },
+    place: { loc: 'tongguan' },
+    background: '乾元二年春返华州途中经潼关，见士卒筑城，借潼关吏之口总结哥舒翰失守之教训，作「三吏」之一。',
+    eventIds: ['anshi'],
+    credibility: { date: 'B', place: 'B', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷二一七（维基文库影印底本）。',
+    sources: REFS(R('qts', 'A', '卷二一七'), R('dpsx', 'B', '卷七'), R('tsjs', 'B', '潼关吏条目')),
+  },
+  {
+    id: 'dufu-xinhunbie',
+    title: '新婚别',
+    poetId: 'dufu',
+    genre: '五言古诗（新题乐府）',
+    themes: ['社会现实', '爱情与友情'],
+    text: '兔丝附蓬麻，引蔓故不长。\n嫁女与征夫，不如弃路旁。\n结发为妻子，席不暖君床。\n暮婚晨告别，无乃太匆忙。\n君行虽不远，守边赴河阳。\n妾身未分明，何以拜姑嫜。\n父母养我时，日夜令我藏。\n生女有所归，鸡狗亦得将。\n君今往死地，沉痛迫中肠。\n誓欲随君去，形势反苍黄。\n勿为新婚念，努力事戎行。\n妇人在军中，兵气恐不扬。\n自嗟贫家女，久致罗襦裳。\n罗襦不复施，对君洗红妆。\n仰视百鸟飞，大小必双翔。\n人事多错迕，与君永相望。',
+    date: { year: 759 },
+    place: { uncertain: true, note: '自洛阳返华州途中所作' },
+    background: '乾元二年春返华州途中作「三别」之一，借新婚妇人口吻，写「暮婚晨告别」之痛。',
+    eventIds: ['anshi'],
+    credibility: { date: 'B', place: 'C', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷二一七（维基文库影印底本）。',
+    sources: REFS(R('qts', 'A', '卷二一七'), R('dpsx', 'B', '卷七'), R('tsjs', 'B', '新婚别条目')),
+  },
+  {
+    id: 'dufu-chuilaobie',
+    title: '垂老别',
+    poetId: 'dufu',
+    genre: '五言古诗（新题乐府）',
+    themes: ['社会现实'],
+    text: '四郊未宁静，垂老不得安。\n子孙阵亡尽，焉用身独完。\n投杖出门去，同行为辛酸。\n幸有牙齿存，所悲骨髓干。\n男儿既介胄，长揖别上官。\n老妻卧路啼，岁暮衣裳单。\n孰知是死别，且复伤其寒。\n此去必不归，还闻劝加餐。\n土门壁甚坚，杏园度亦难。\n势异邺城下，纵死时犹宽。\n人生有离合，岂择衰老端。\n忆昔少壮日，迟回竟长叹。\n万国尽征戍，烽火被冈峦。\n积尸草木腥，流血川原丹。\n何乡为乐土，安敢尚盘桓。\n弃绝蓬室居，塌然摧肺肝。',
+    date: { year: 759 },
+    place: { uncertain: true, note: '自洛阳返华州途中所作' },
+    background: '乾元二年春返华州途中作「三别」之一，写老翁子孙阵亡、垂老从军，与老妻诀别之痛。',
+    eventIds: ['anshi'],
+    credibility: { date: 'B', place: 'C', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷二一七（维基文库影印底本）。',
+    sources: REFS(R('qts', 'A', '卷二一七'), R('dpsx', 'B', '卷七'), R('tsjs', 'B', '垂老别条目')),
+  },
+  {
+    id: 'dufu-wujiabie',
+    title: '无家别',
+    poetId: 'dufu',
+    genre: '五言古诗（新题乐府）',
+    themes: ['社会现实'],
+    text: '寂寞天宝后，园庐但蒿藜。\n我里百余家，世乱各东西。\n存者无消息，死者为尘泥。\n贱子因阵败，归来寻旧蹊。\n人行见空巷，日瘦气惨凄。\n但对狐与狸，竖毛怒我啼。\n四邻何所有，一二老寡妻。\n宿鸟恋本枝，安辞且穷栖。\n方春独荷锄，日暮还灌畦。\n县吏知我至，召令习鼓鞞。\n虽从本州役，内顾无所携。\n近行止一身，远去终转迷。\n家乡既荡尽，远近理亦齐。\n永痛长病母，五年委沟溪。\n生我不得力，终身两酸嘶。\n人生无家别，何以为烝黎。',
+    date: { year: 759 },
+    place: { uncertain: true, note: '自洛阳返华州途中所作' },
+    background: '乾元二年春返华州途中作「三别」之一，写邺城溃败后士兵归乡，家乡荡尽、复被征发的无家之悲。',
+    eventIds: ['anshi'],
+    credibility: { date: 'B', place: 'C', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷二一七（维基文库影印底本）。',
+    sources: REFS(R('qts', 'A', '卷二一七'), R('dpsx', 'B', '卷七'), R('tsjs', 'B', '无家别条目')),
   },
   {
     id: 'dufu-bingchexing',
@@ -498,7 +621,95 @@ export const SHENG_POEMS_1: Poem[] = [
     textVerified: false,
     sources: REFS(R('qts', 'A'), R('dpsx', 'B', '卷九')),
   },
-
+  {
+    id: 'dufu-jueju-chiri',
+    title: '绝句二首·其一',
+    poetId: 'dufu',
+    genre: '五言绝句',
+    themes: ['山水田园'],
+    text: '迟日江山丽，春风花草香。\n泥融飞燕子，沙暖睡鸳鸯。',
+    date: { year: 764, uncertain: true, note: '约广德二年（764）居成都草堂时作' },
+    place: { loc: 'chengdu', uncertain: true, note: '成都草堂时期所作' },
+    background: '《绝句二首》其一，写春日丽景，四句两联全对，为五绝名篇。',
+    credibility: { date: 'C', place: 'C', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷二二八《绝句二首》其一（维基文库影印底本）。',
+    sources: REFS(R('qts', 'A', '卷二二八'), R('dpsx', 'B', '系年')),
+  },
+  {
+    id: 'dufu-qianchusai6',
+    title: '前出塞·其六',
+    poetId: 'dufu',
+    genre: '五言古诗',
+    themes: ['边塞战争'],
+    text: '挽弓当挽强，用箭当用长。\n射人先射马，擒贼先擒王。\n杀人亦有限，列国自有疆。\n苟能制侵陵，岂在多杀伤。',
+    date: { year: 752, uncertain: true, note: '《前出塞九首》约天宝十一载（752）前后作' },
+    background: '《前出塞九首》其六，讥刺穷兵黩武，主张守疆止戈，「射人先射马」等语传诵千古。',
+    credibility: { date: 'C', place: 'D', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷二一八（维基文库影印底本）。',
+    sources: REFS(R('qts', 'A', '卷二一八'), R('dpsx', 'B', '系年')),
+  },
+  {
+    id: 'dufu-beizheng',
+    title: '北征',
+    poetId: 'dufu',
+    genre: '五言古诗',
+    themes: ['社会现实', '咏怀'],
+    text: '皇帝二载秋，闰八月初吉。\n杜子将北征，苍茫问家室。\n维时遭艰虞，朝野少暇日。\n顾惭恩私被，诏许归蓬荜。\n拜辞诣阙下，怵惕久未出。\n虽乏谏诤姿，恐君有遗失。\n君诚中兴主，经纬固密勿。\n东胡反未已，臣甫愤所切。\n挥涕恋行在，道途犹恍惚。\n乾坤含疮痍，忧虞何时毕。\n靡靡逾阡陌，人烟眇萧瑟。\n所遇多被伤，呻吟更流血。\n回首凤翔县，旌旗晚明灭。\n前登寒山重，屡得饮马窟。\n邠郊入地底，泾水中荡潏。\n猛虎立我前，苍崖吼时裂。\n菊垂今秋花，石戴古车辙。\n青云动高兴，幽事亦可悦。\n山果多琐细，罗生杂橡栗。\n或红如丹砂，或黑如点漆。\n雨露之所濡，甘苦齐结实。\n缅思桃源内，益叹身世拙。\n坡陀望鄜畤，岩谷互出没。\n我行已水滨，我仆犹木末。\n鸱鸟鸣黄桑，野鼠拱乱穴。\n夜深经战场，寒月照白骨。\n潼关百万师，往者散何卒。\n遂令半秦民，残害为异物。\n况我堕胡尘，及归尽华发。\n经年至茅屋，妻子衣百结。\n恸哭松声回，悲泉共幽咽。\n平生所娇儿，颜色白胜雪。\n见耶背面啼，垢腻脚不袜。\n床前两小女，补绽才过膝。\n海图坼波涛，旧绣移曲折。\n天吴及紫凤，颠倒在裋褐。\n老夫情怀恶，呕泄卧数日。\n那无囊中帛，救汝寒凛栗。\n粉黛亦解苞，衾裯稍罗列。\n瘦妻面复光，痴女头自栉。\n学母无不为，晓妆随手抹。\n移时施朱铅，狼藉画眉阔。\n生还对童稚，似欲忘饥渴。\n问事竞挽须，谁能即嗔喝。\n翻思在贼愁，甘受杂乱聒。\n新归且慰意，生理焉能说。\n至尊尚蒙尘，几日休练卒。\n仰观天色改，坐觉祆氛豁。\n阴风西北来，惨澹随回纥。\n其王愿助顺，其俗善驰突。\n送兵五千人，驱马一万匹。\n此辈少为贵，四方服勇决。\n所用皆鹰腾，破敌过箭疾。\n圣心颇虚伫，时议气欲夺。\n伊洛指掌收，西京不足拔。\n官军请深入，蓄锐可俱发。\n此举开青徐，旋瞻略恒碣。\n昊天积霜露，正气有肃杀。\n祸转亡胡岁，势成擒胡月。\n胡命其能久，皇纲未宜绝。\n忆昨狼狈初，事与古先别。\n奸臣竟菹醢，同恶随荡析。\n不闻夏殷衰，中自诛褒妲。\n周汉获再兴，宣光果明哲。\n桓桓陈将军，仗钺奋忠烈。\n微尔人尽非，于今国犹活。\n凄凉大同殿，寂寞白兽闼。\n都人望翠华，佳气向金阙。\n园陵固有神，扫洒数不缺。\n煌煌太宗业，树立甚宏达。',
+    date: { year: 757, note: '至德二载（757）闰八月自凤翔归鄜州途中所作，诗自明「皇帝二载秋」' },
+    place: { loc: 'qiangcun', uncertain: true, note: '归鄜州羌村途中所作' },
+    background: '至德二载杜甫得诏归鄜州省家，途中目睹战乱疮痍，抵家后作此长篇叙事名篇，与《自京赴奉先县咏怀五百字》并称。',
+    credibility: { date: 'A', place: 'B', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷二一七（维基文库影印底本）；原注「归至凤翔，墨制放往鄜州作」；维时遭艰虞一作危，石戴古车辙一作带，不闻夏殷衰句下注「当作殷周」等异文从底本。',
+    sources: REFS(R('qts', 'A', '卷二一七'), R('dpsx', 'B', '卷五')),
+  },
+  {
+    id: 'dufu-qiangcun1',
+    title: '羌村三首·其一',
+    poetId: 'dufu',
+    genre: '五言古诗',
+    themes: ['社会现实', '思乡思亲'],
+    text: '峥嵘赤云西，日脚下平地。\n柴门鸟雀噪，归客千里至。\n妻孥怪我在，惊定还拭泪。\n世乱遭飘荡，生还偶然遂。\n邻人满墙头，感叹亦歔欷。\n夜阑更秉烛，相对如梦寐。',
+    date: { year: 757, note: '至德二载（757）闰八月抵鄜州羌村后作' },
+    place: { loc: 'qiangcun' },
+    background: '《羌村三首》其一，写乱世生还、家人惊定而泣，「相对如梦寐」语浅情深。',
+    credibility: { date: 'A', place: 'A', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷二一七（维基文库影印底本）。',
+    sources: REFS(R('qts', 'A', '卷二一七'), R('dpsx', 'B', '卷五')),
+  },
+  {
+    id: 'dufu-qiuxing1',
+    title: '秋兴八首·其一',
+    poetId: 'dufu',
+    genre: '七言律诗',
+    themes: ['咏怀', '思乡思亲'],
+    text: '玉露凋伤枫树林，巫山巫峡气萧森。\n江间波浪兼天涌，塞上风云接地阴。\n丛菊两开他日泪，孤舟一系故园心。\n寒衣处处催刀尺，白帝城高急暮砧。',
+    date: { year: 766, uncertain: true, note: '约大历元年（766）寓居夔州时作' },
+    place: { loc: 'kuizhou' },
+    background: '《秋兴八首》其一，居夔州悲秋怀京华，为七律组诗之冠。',
+    credibility: { date: 'B', place: 'A', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷二三〇（维基文库影印底本）。',
+    sources: REFS(R('qts', 'A', '卷二三〇'), R('dpsx', 'B', '系年')),
+  },
+  {
+    id: 'dufu-tongzhugong',
+    title: '同诸公登慈恩寺塔',
+    poetId: 'dufu',
+    genre: '五言古诗',
+    themes: ['登临游览', '咏怀'],
+    text: '高标跨苍天，烈风无时休。\n自非旷士怀，登兹翻百忧。\n方知象教力，足可追冥搜。\n仰穿龙蛇窟，始出枝撑幽。\n七星在北户，河汉声西流。\n羲和鞭白日，少昊行清秋。\n秦山忽破碎，泾渭不可求。\n俯视但一气，焉能辨皇州。\n回首叫虞舜，苍梧云正愁。\n惜哉瑶池饮，日晏昆仑丘。\n黄鹄去不息，哀鸣何所投。\n君看随阳雁，各有稻粱谋。',
+    date: { year: 752, note: '天宝十一载（752）秋与高适、薛据、岑参、储光羲同登慈恩寺塔唱和' },
+    place: { loc: 'changan' },
+    background: '天宝十一载与高适、薛据、岑参、储光羲同登长安慈恩寺塔（大雁塔），同题唱和，杜作为诸作之冠。',
+    credibility: { date: 'B', place: 'A', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷二一六（维基文库影印底本）；高标跨苍天一作跨穹，旷士一作壮士，足可一作立可，始出一作始惊，秦山一作泰山。',
+    sources: REFS(R('qts', 'A', '卷二一六'), R('dpsx', 'B', '系年')),
+  },
   // ═══════════ 王维 ═══════════
   {
     id: 'wangwei-shanju',
@@ -1692,6 +1903,7 @@ export const SHENG_POEMS_1: Poem[] = [
     "text": "A"
   },
   "textVerified": false,
+  "funFact": "那一年的春天和秋天，他们写诗、畅饮、忧思和欢愉，都无比纯粹。",
   "sources": [
     {
       "source": "qts",
@@ -1854,7 +2066,8 @@ export const SHENG_POEMS_1: Poem[] = [
     "place": "C",
     "text": "A"
   },
-  "textVerified": false,
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷一八二（维基文库影印底本）；翻为松下尘一作今为松下尘。",
   "sources": [
     {
       "source": "qts",
@@ -2005,7 +2218,8 @@ export const SHENG_POEMS_1: Poem[] = [
     "place": "B",
     "text": "A"
   },
-  "textVerified": false,
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二二五（维基文库影印底本）。",
   "sources": [
     {
       "source": "qts",
@@ -2127,6 +2341,620 @@ export const SHENG_POEMS_1: Poem[] = [
       "source": "tsjs",
       "credibility": "B",
       "detail": "献始兴公条目"
+    }
+  ]
+},
+{
+  "id": "zhangjiuling-zijunzhichuyi",
+  "title": "自君之出矣",
+  "poetId": "zhangjiuling",
+  "genre": "五言绝句",
+  "themes": [
+    "爱情与友情",
+    "咏怀"
+  ],
+  "text": "自君之出矣，不复理残机。\n思君如满月，夜夜减清辉。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "乐府古题，以满月减清辉喻思妇容颜日损，含蓄深婉。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷四九（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷四九"
+    }
+  ]
+},
+// ═══════════ 杜甫 ═══════════
+{
+  "id": "dufu-yueye",
+  "title": "月夜",
+  "poetId": "dufu",
+  "genre": "五言律诗",
+  "themes": [
+    "思乡思亲",
+    "爱情与友情"
+  ],
+  "text": "今夜鄜州月，闺中只独看。\n遥怜小儿女，未解忆长安。\n香雾云鬟湿，清辉玉臂寒。\n何时倚虚幌，双照泪痕干。",
+  "date": {
+    "year": 756,
+    "note": "至德元载（756）八月陷贼长安时作"
+  },
+  "place": {
+    "loc": "changan"
+  },
+  "background": "杜甫被安史叛军所拘于长安，望月遥想鄜州妻儿，以对方处境写己之思念，为杜诗深婉之最。",
+  "credibility": {
+    "date": "B",
+    "place": "A",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二二四（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷二二四"
+    },
+    {
+      "source": "dpsx",
+      "credibility": "B",
+      "detail": "卷四"
+    }
+  ]
+},
+{
+  "id": "dufu-qujiang1",
+  "title": "曲江二首·其一",
+  "poetId": "dufu",
+  "genre": "七言律诗",
+  "themes": [
+    "咏怀",
+    "人生感悟"
+  ],
+  "text": "一片花飞减却春，风飘万点正愁人。\n且看欲尽花经眼，莫厌伤多酒入唇。\n江上小堂巢翡翠，花边高冢卧麒麟。\n细推物理须行乐，何用浮名绊此身。",
+  "date": {
+    "year": 758,
+    "note": "乾元元年（758）春游曲江时作"
+  },
+  "place": {
+    "loc": "changan"
+  },
+  "background": "《曲江二首》其一，居谏省而忧时伤春，以落花起兴，「细推物理须行乐」语含悲慨。",
+  "credibility": {
+    "date": "B",
+    "place": "A",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二二五（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷二二五"
+    },
+    {
+      "source": "dpsx",
+      "credibility": "B",
+      "detail": "卷六"
+    }
+  ]
+},
+{
+  "id": "dufu-youchengwulang",
+  "title": "又呈吴郎",
+  "poetId": "dufu",
+  "genre": "七言律诗",
+  "themes": [
+    "社会现实"
+  ],
+  "text": "堂前扑枣任西邻，无食无儿一妇人。\n不为困穷宁有此，只缘恐惧转须亲。\n即防远客虽多事，使插疏篱却甚真。\n已诉征求贫到骨，正思戎马泪盈巾。",
+  "date": {
+    "year": 767,
+    "note": "大历二年（767）寓居夔州时作"
+  },
+  "place": {
+    "loc": "kuizhou"
+  },
+  "background": "杜甫劝吴郎任邻家贫妇扑枣，由一妇之困推到「征求贫到骨」的时世之痛，小题目见大襟抱。",
+  "credibility": {
+    "date": "B",
+    "place": "A",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二三一（维基文库影印底本）；使插疏篱却甚真，通行本多作便插疏篱却甚真。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷二三一"
+    },
+    {
+      "source": "dpsx",
+      "credibility": "B",
+      "detail": "卷二十"
+    }
+  ]
+},
+{
+  "id": "dufu-menglibai1",
+  "title": "梦李白二首·其一",
+  "poetId": "dufu",
+  "genre": "五言古诗",
+  "themes": [
+    "爱情与友情",
+    "咏怀"
+  ],
+  "text": "死别已吞声，生别常恻恻。\n江南瘴疠地，逐客无消息。\n故人入我梦，明我长相忆。\n君今在罗网，何以有羽翼。\n恐非平生魂，路远不可测。\n魂来枫林青，魂返关塞黑。\n落月满屋梁，犹疑照颜色。\n水深波浪阔，无使蛟龙得。",
+  "date": {
+    "year": 759,
+    "note": "乾元二年（759）李白流夜郎时作"
+  },
+  "place": {
+    "loc": "qinzhou",
+    "uncertain": true,
+    "note": "时杜甫寓居秦州"
+  },
+  "background": "李白长流夜郎，杜甫积思成梦，《梦李白二首》其一写梦见故人之疑惧与挂念，「落月满屋梁」为千古名句。",
+  "credibility": {
+    "date": "B",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二一八（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷二一八"
+    },
+    {
+      "source": "dpsx",
+      "credibility": "B",
+      "detail": "卷七"
+    }
+  ]
+},
+// ═══════════ 李白 ═══════════
+{
+  "id": "libai-nanlingbieertong",
+  "title": "南陵别儿童入京",
+  "poetId": "libai",
+  "genre": "七言古诗",
+  "themes": [
+    "咏怀"
+  ],
+  "text": "白酒新熟山中归，黄鸡啄黍秋正肥。\n呼童烹鸡酌白酒，儿女嬉笑牵人衣。\n高歌取醉欲自慰，起舞落日争光辉。\n游说万乘苦不早，著鞭跨马涉远道。\n会稽愚妇轻买臣，余亦辞家西入秦。\n仰天大笑出门去，我辈岂是蓬蒿人。",
+  "date": {
+    "year": 742,
+    "uncertain": true,
+    "note": "天宝元年（742）应诏入京前作"
+  },
+  "place": {
+    "uncertain": true,
+    "note": "南陵（今安徽南陵）别家之作"
+  },
+  "background": "天宝元年玄宗下诏征召，李白自南陵别家人西入长安，「仰天大笑出门去」写尽狂喜。",
+  "credibility": {
+    "date": "C",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷一七四（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷一七四"
+    },
+    {
+      "source": "lbjz",
+      "credibility": "B",
+      "detail": "系年"
+    }
+  ]
+},
+{
+  "id": "libai-bajiuwenyue",
+  "title": "把酒问月",
+  "poetId": "libai",
+  "genre": "七言古诗",
+  "themes": [
+    "咏怀",
+    "人生感悟"
+  ],
+  "text": "青天有月来几时？我今停杯一问之。\n人攀明月不可得，月行却与人相随。\n皎如飞镜临丹阙，绿烟灭尽清辉发。\n但见宵从海上来，宁知晓向云间没？\n白兔捣药秋复春，姮娥孤栖与谁邻？\n今人不见古时月，今月曾经照古人。\n古人今人若流水，共看明月皆如此。\n唯愿当歌对酒时，月光长照金樽里。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "题下自注「故人贾淳令予问之」。「今人不见古时月，今月曾经照古人」以月光贯穿古今，哲思与豪情并具。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷一七九（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷一七九"
+    },
+    {
+      "source": "lbjz",
+      "credibility": "B",
+      "detail": "笺注"
+    }
+  ]
+},
+{
+  "id": "libai-yuezhonglangu",
+  "title": "越中览古",
+  "poetId": "libai",
+  "genre": "七言绝句",
+  "themes": [
+    "咏史怀古"
+  ],
+  "text": "越王勾践破吴归，义士还乡尽锦衣。\n宫女如花满春殿，只今惟有鹧鸪飞。",
+  "date": {
+    "note": "系年无考"
+  },
+  "place": {
+    "loc": "yuezhou",
+    "uncertain": true,
+    "note": "游越中时作"
+  },
+  "background": "前三句极力铺写勾践灭吴后之盛，末句以「鹧鸪飞」一笔扫空，怀古之法别开生面。",
+  "credibility": {
+    "date": "D",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷一八一（维基文库影印底本）；义士还乡句下注有异文。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷一八一"
+    }
+  ]
+},
+{
+  "id": "libai-sutailangu",
+  "title": "苏台览古",
+  "poetId": "libai",
+  "genre": "七言绝句",
+  "themes": [
+    "咏史怀古"
+  ],
+  "text": "旧苑荒台杨柳新，菱歌清唱不胜春。\n只今惟有西江月，曾照吴王宫里人。",
+  "date": {
+    "note": "系年无考"
+  },
+  "place": {
+    "loc": "suzhou",
+    "uncertain": true,
+    "note": "游姑苏时作"
+  },
+  "background": "姑苏台怀古，以永恒之月对照吴宫之废，与《越中览古》同为太白怀古双璧。",
+  "credibility": {
+    "date": "D",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷一八一（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷一八一"
+    }
+  ]
+},
+{
+  "id": "libai-pusaman",
+  "title": "菩萨蛮（平林漠漠烟如织）",
+  "poetId": "libai",
+  "genre": "词·小令",
+  "themes": [
+    "思乡思亲",
+    "登临游览"
+  ],
+  "text": "平林漠漠烟如织，寒山一带伤心碧。\n暝色入高楼，有人楼上愁。\n玉阶空伫立，宿鸟归飞急。\n何处是归程，长亭更短亭。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "旧题李白作，与《忆秦娥》并称「百代词曲之祖」；然学界多疑非李白作，或为晚唐五代人作。按《全唐诗》卷八九〇题署收录，可信度从低。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "D"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷八九〇（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "D",
+      "detail": "卷八九〇（题李白，权属存疑）"
+    }
+  ]
+},
+// ═══════════ 沈如筠 ═══════════
+{
+  "id": "shenruyun-guiyuan",
+  "title": "闺怨·其一",
+  "poetId": "shenruyun",
+  "genre": "五言绝句",
+  "themes": [
+    "爱情与友情"
+  ],
+  "text": "雁尽书难寄，愁多梦不成。\n愿随孤月影，流照伏波营。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "《闺怨二首》其一，愿化月光流照征人营垒，思致新颖，为唐代闺怨名篇。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷一一四（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷一一四"
+    }
+  ]
+},
+// ═══════════ 刘方平 ═══════════
+{
+  "id": "liufangping-chunyuan",
+  "title": "春怨",
+  "poetId": "liufangping",
+  "genre": "七言绝句",
+  "themes": [
+    "爱情与友情"
+  ],
+  "text": "纱窗日落渐黄昏，金屋无人见泪痕。\n寂寞空庭春欲晚，梨花满地不开门。",
+  "date": {
+    "note": "系年无考"
+  },
+  "background": "写宫人春暮独处之怨，以梨花满地衬深宫寂寞，含蓄不露。",
+  "credibility": {
+    "date": "D",
+    "place": "D",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二五一（维基文库影印底本）；春欲晚一作春又晚。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷二五一"
+    }
+  ]
+},
+// ═══════════ 杜甫 ═══════════
+{
+  "id": "dufu-zongwushengri",
+  "title": "宗武生日",
+  "poetId": "dufu",
+  "genre": "五言排律",
+  "themes": [
+    "爱情与友情",
+    "人生感悟"
+  ],
+  "text": "小子何时见，高秋此日生。\n自从都邑语，已伴老夫名。\n诗是吾家事，人传世上情。\n熟精文选理，休觅彩衣轻。\n凋瘵筵初秩，欹斜坐不成。\n流霞分片片，涓滴就徐倾。",
+  "date": {
+    "year": 766,
+    "uncertain": true,
+    "note": "约大历元年（766）寓居夔州时作，一说大历二年"
+  },
+  "place": {
+    "loc": "kuizhou",
+    "uncertain": true
+  },
+  "background": "杜甫幼子宗武生日，谆谆告以「诗是吾家事」，勉其熟精《文选》、勿慕彩衣娱亲之虚名。",
+  "credibility": {
+    "date": "C",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二三一（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷二三一"
+    },
+    {
+      "source": "dpsx",
+      "credibility": "B",
+      "detail": "系年"
+    }
+  ]
+},
+{
+  "id": "dufu-fengzengweizuocheng",
+  "title": "奉赠韦左丞丈二十二韵",
+  "poetId": "dufu",
+  "genre": "五言古诗",
+  "themes": [
+    "咏怀",
+    "社会现实"
+  ],
+  "text": "纨绔不饿死，儒冠多误身。\n丈人试静听，贱子请具陈。\n甫昔少年日，早充观国宾。\n读书破万卷，下笔如有神。\n赋料扬雄敌，诗看子建亲。\n李邕求识面，王翰愿卜邻。\n自谓颇挺出，立登要路津。\n致君尧舜上，再使风俗淳。\n此意竟萧条，行歌非隐沦。\n骑驴三十载，旅食京华春。\n朝扣富儿门，暮随肥马尘。\n残杯与冷炙，到处潜悲辛。\n主上顷见征，欻然欲求伸。\n青冥却垂翅，蹭蹬无纵鳞。\n甚愧丈人厚，甚知丈人真。\n每于百僚上，猥诵佳句新。\n窃效贡公喜，难甘原宪贫。\n焉能心怏怏，只是走踆踆。\n今欲东入海，即将西去秦。\n尚怜终南山，回首清渭滨。\n常拟报一饭，况怀辞大臣。\n白鸥没浩荡，万里谁能驯。",
+  "date": {
+    "year": 748,
+    "uncertain": true,
+    "note": "约天宝七载（748）赠尚书左丞韦济"
+  },
+  "place": {
+    "loc": "changan"
+  },
+  "background": "天宝六载应诏被黜后，向尚书左丞韦济陈情干谒之作；「读书破万卷，下笔如有神」「致君尧舜上，再使风俗淳」皆出于此。",
+  "credibility": {
+    "date": "C",
+    "place": "A",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二一六（维基文库影印底本）；甫昔少年日一作妙年日，卜邻一作为邻，旅食一作旅客，白鸥没一作白鸥波。诗中原注及李林甫抑士事，与杜甫「应制举被黜」（747）事件呼应。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷二一六"
+    },
+    {
+      "source": "dpsx",
+      "credibility": "B",
+      "detail": "卷一"
+    }
+  ]
+},
+{
+  "id": "dufu-tongquanyi",
+  "title": "通泉驿南去通泉县十五里山水作",
+  "poetId": "dufu",
+  "genre": "五言古诗",
+  "themes": [
+    "山水田园",
+    "咏怀"
+  ],
+  "text": "溪行衣自湿，亭午气始散。\n冬温蚊蚋在，人远凫鸭乱。\n登顿生曾阴，攲倾出高岸。\n驿楼衰柳侧，县郭轻烟畔。\n一川何绮丽，尽目穷壮观。\n山色远寂寞，江光夕滋漫。\n伤时愧孔父，去国同王粲。\n我生苦飘零，所历有嗟叹。",
+  "date": {
+    "year": 762,
+    "uncertain": true,
+    "note": "宝应元年（762）避乱梓州射洪途中作"
+  },
+  "place": {
+    "uncertain": true,
+    "note": "通泉驿（今四川射洪南）"
+  },
+  "background": "避乱入蜀途中作，借山水之丽反衬飘零之痛；末四句以孔子伤时、王粲去国自比，「我生苦飘零，所历有嗟叹」为杜甫自伤身世的名句。",
+  "credibility": {
+    "date": "C",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二二〇（维基文库影印底本）；冬温蚊蚋在，通行本多作冬温蚊蚋集。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷二二〇"
+    },
+    {
+      "source": "dpsx",
+      "credibility": "B",
+      "detail": "系年"
+    }
+  ]
+},
+{
+  "id": "dufu-zijingfengxian",
+  "title": "自京赴奉先县咏怀五百字",
+  "poetId": "dufu",
+  "genre": "五言古诗",
+  "themes": [
+    "社会现实",
+    "咏怀"
+  ],
+  "text": "杜陵有布衣，老大意转拙。\n许身一何愚，窃比稷与契。\n居然成濩落，白首甘契阔。\n盖棺事则已，此志常觊豁。\n穷年忧黎元，叹息肠内热。\n取笑同学翁，浩歌弥激烈。\n非无江海志，萧洒送日月。\n生逢尧舜君，不忍便永诀。\n当今廊庙具，构厦岂云缺。\n葵藿倾太阳，物性固莫夺。\n顾惟蝼蚁辈，但自求其穴。\n胡为慕大鲸，辄拟偃溟渤。\n以兹悟生理，独耻事干谒。\n兀兀遂至今，忍为尘埃没。\n终愧巢与由，未能易其节。\n沉饮聊自适，放歌颇愁绝。\n岁暮百草零，疾风高冈裂。\n天衢阴峥嵘，客子中夜发。\n霜严衣带断，指直不得结。\n凌晨过骊山，御榻在嵽嵲。\n蚩尤塞寒空，蹴踏崖谷滑。\n瑶池气郁律，羽林相摩戛。\n君臣留欢娱，乐动殷樛嶱。\n赐浴皆长缨，与宴非短褐。\n彤庭所分帛，本自寒女出。\n鞭挞其夫家，聚敛贡城阙。\n圣人筐篚恩，实欲邦国活。\n臣如忽至理，君岂弃此物。\n多士盈朝廷，仁者宜战栗。\n况闻内金盘，尽在卫霍室。\n中堂舞神仙，烟雾散玉质。\n煖客貂鼠裘，悲管逐清瑟。\n劝客驼蹄羹，霜橙压香橘。\n朱门酒肉臭，路有冻死骨。\n荣枯咫尺异，惆怅难再述。\n北辕就泾渭，官渡又改辙。\n群冰从西下，极目高崒兀。\n疑是崆峒来，恐触天柱折。\n河梁幸未坼，枝撑声窸窣。\n行旅相攀援，川广不可越。\n老妻寄异县，十口隔风雪。\n谁能久不顾，庶往共饥渴。\n入门闻号咷，幼子饥已卒。\n吾宁舍一哀，里巷亦呜咽。\n所愧为人父，无食致夭折。\n岂知秋未登，贫寠有仓卒。\n生常免租税，名不隶征伐。\n抚迹犹酸辛，平人固骚屑。\n默思失业徒，因念远戍卒。\n忧端齐终南，澒洞不可掇。",
+  "date": {
+    "year": 755,
+    "note": "天宝十四载（755）十一月，安史之乱爆发前夕"
+  },
+  "place": {
+    "loc": "changan",
+    "uncertain": true,
+    "note": "自长安赴奉先县（今陕西蒲城）途中所作，抵家后成篇"
+  },
+  "eventIds": [
+    "anshi"
+  ],
+  "background": "天宝十四载十一月，杜甫自长安赴奉先县探家。一路目击骊山华清宫的豪奢与民间的饥寒，写下「朱门酒肉臭，路有冻死骨」。抵家时幼子已因饥饿夭折——「入门闻号咷，幼子饥已卒」「所愧为人父，无食致夭折」，一字一泪；诗人由己及人，「默思失业徒，因念远戍卒」，将一己丧子之痛推向对天下的忧念。",
+  "credibility": {
+    "date": "A",
+    "place": "B",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二一六（维基文库影印底本）；沉饮聊自适一作沉饮聊自遣，放歌颇愁绝一作放歌破愁绝。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷二一六"
+    },
+    {
+      "source": "dpsx",
+      "credibility": "B",
+      "detail": "卷四"
+    }
+  ]
+},
+// ═══════════ 王维 ═══════════
+{
+  "id": "wangwei-xizusan",
+  "title": "喜祖三至留宿",
+  "poetId": "wangwei",
+  "genre": "五言律诗",
+  "themes": [
+    "爱情与友情"
+  ],
+  "text": "门前洛阳客，下马拂征衣。\n不枉故人驾，平生多掩扉。\n行人返深巷，积雪带余晖。\n早岁同袍者，高车何处归。",
+  "date": {
+    "year": 735,
+    "uncertain": true,
+    "note": "约开元中祖咏客长安时作"
+  },
+  "place": {
+    "loc": "changan",
+    "uncertain": true,
+    "note": "王维宅在长安"
+  },
+  "background": "祖咏（行三）来访留宿，王维喜而赋诗，「不枉故人驾」见挚友深情；与《赠祖三咏》同为王祖交谊的诗证。",
+  "credibility": {
+    "date": "C",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷一二六（维基文库影印底本）。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷一二六"
+    },
+    {
+      "source": "wmjz",
+      "credibility": "B",
+      "detail": "喜祖三至留宿"
     }
   ]
 }

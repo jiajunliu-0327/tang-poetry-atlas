@@ -2,7 +2,9 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Poet, PoetEvent } from '../../types';
 import {
   getLoc,
+  getPoet,
   locatedEvents,
+  poemsMentionedInEvent,
   poemsOfPoet,
   relationsOfPoet,
   relationPartner,
@@ -79,6 +81,13 @@ export function PoetPanel(props: Props) {
       .slice(0, 5);
   }, [curEvent, poems]);
 
+  /** 事件文字中点名的诗作（本诗人 + 跨作者；已出现在「该时期代表作品」中的不重复） */
+  const mentionedPoems = useMemo(() => {
+    if (!curEvent) return [];
+    const own = new Set(relatedPoems.map((p) => p.id));
+    return poemsMentionedInEvent(curEvent, poet.id).filter((p) => !own.has(p.id));
+  }, [curEvent, relatedPoems, poet.id]);
+
   const bornBadge = poet.bornUncertain ? 'C' : 'B';
   const diedBadge = poet.diedUncertain ? 'C' : 'B';
 
@@ -86,9 +95,9 @@ export function PoetPanel(props: Props) {
     <div className="panel poet-panel">
       <header className="panel-head poet-head">
         {portraitOf(poet.id) ? (
-          <img className="poet-portrait" src={portraitOf(poet.id)} alt={`${poet.name}古画像`} title="古画像（公有领域，来源维基共享资源）" />
+          <img className="poet-portrait" src={portraitOf(poet.id)} alt={`${poet.name}古画像`} title="古画像" />
         ) : (
-          <div className="poet-seal" title="暂无传世画像，以姓氏印章示意">{sealChar(poet)}</div>
+          <div className="poet-seal" title="暂无画像，以姓氏印章示意">{sealChar(poet)}</div>
         )}
         <div className="poet-head-main">
           <h2 className="panel-title">{poet.name}</h2>
@@ -121,7 +130,7 @@ export function PoetPanel(props: Props) {
         </div>
         {poet.intro && <p className="poet-intro">{poet.intro}</p>}
         {poet.funFact && (
-          <div className="fun-fact"><span className="fun-badge">趣</span>{poet.funFact}</div>
+          <div className="fun-fact"><span className="fun-badge" title="彩蛋 · 亦取「喝彩」之意">彩</span>{poet.funFact}</div>
         )}
 
         {poet.representative && poet.representative.length > 0 && (
@@ -181,6 +190,16 @@ export function PoetPanel(props: Props) {
                     ))}
                   </div>
                 )}
+                {mentionedPoems.length > 0 && (
+                  <div className="tc-poems">
+                    <span className="muted">相关诗作：</span>
+                    {mentionedPoems.map((p) => (
+                      <button key={p.id} className="lnk" onClick={() => onOpen({ kind: 'poem', id: p.id })}>
+                        《{p.title}》<span className="muted">·{getPoet(p.poetId)?.name ?? ''}</span>
+                      </button>
+                    ))}
+                  </div>
+                )}
               </div>
             )}
 
@@ -199,7 +218,7 @@ export function PoetPanel(props: Props) {
                     {e.detail}
                     {e.yearEnd ? <span className="muted">（{e.year}—{e.yearEnd}）</span> : null}
                     {e.funFact && (
-                      <div className="fun-fact"><span className="fun-badge">趣</span>{e.funFact}</div>
+                      <div className="fun-fact"><span className="fun-badge" title="彩蛋 · 亦取「喝彩」之意">彩</span>{e.funFact}</div>
                     )}
                   </div>
                 </li>

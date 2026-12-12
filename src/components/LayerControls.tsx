@@ -71,7 +71,11 @@ export function LayerControls({ layers, onToggle, mode, onMode, legendOpen, onTo
               <span className="cred-badge cred-b" title="可信 · 文献与学术研究支持">可信</span>
               <span className="cred-badge cred-c" title="推断 · 合理学术推定">推断</span>
               <span className="cred-badge cred-d" title="存疑 · 存疑待考">存疑</span>
-              <span className="muted">可信度徽标</span>
+              <span>可信度徽标</span>
+            </li>
+            <li title="面板与相遇提示中的「彩」标：彩蛋趣谈，亦取「喝彩」之意">
+              <span className="fun-badge">彩</span>
+              <span>彩蛋（亦取「喝彩」之意）</span>
             </li>
           </ul>
         </div>

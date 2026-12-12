@@ -1,55 +1,89 @@
 import type { Poet } from '../types';
 
 /**
- * 诗人古画像（公有领域，来源 Wikimedia Commons）
- * 授权：除刘禹锡像（CC BY-SA 3.0，署名见 PORTRAIT_CREDITS）外均为 Public domain。
- * 图源明细见 README「画像图源与授权」。
+ * 诗人古画像（public/portraits/）。
+ * 全部画像取自百度百科各诗人词条配图（2026-12 收集整理），出处与授权状态以各词条页面为准。
  */
 // 画像路径必须基于 BASE_URL（vite base 为 './'），否则 GitHub Pages 等子路径部署时绝对路径会 404
 const p = (file: string) => `${import.meta.env.BASE_URL}portraits/${file}`;
 
 export const PORTRAITS: Record<string, string> = {
+  // 初唐（10）
+  wangbo: p('wangbo.jpg'),
+  yangjiong: p('yangjiong.jpg'),
+  luzhaolin: p('luzhaolin.jpg'),
+  luobinwang: p('luobinwang.jpg'),
+  chenziang: p('chenziang.jpg'),
+  zhangruoxu: p('zhangruoxu.jpg'),
+  hezhizhang: p('hezhizhang.jpg'),
+  dushenyan: p('dushenyan.jpg'),
+  songzhiwen: p('songzhiwen.jpg'),
+  shenquanqi: p('shenquanqi.jpg'),
+  // 盛唐（18）
   libai: p('libai.jpg'),
   dufu: p('dufu.jpg'),
-  dushenyan: p('dushenyan.jpg'),
-  zhangjiuling: p('zhangjiuling.jpg'),
-  xuetao: p('xuetao.jpg'),
   wangwei: p('wangwei.jpg'),
-  baijuyi: p('baijuyi.jpg'),
   menghaoran: p('menghaoran.jpg'),
+  gaoshi: p('gaoshi.jpg'),
+  censen: p('censhen.jpg'), // 文件名按拼音 censhen
+  wangchangling: p('wangchangling.jpg'),
+  wangzhihuan: p('wangzhihuan.jpg'),
+  cuihao: p('cuihao.jpg'),
+  wanghan: p('wanghan.jpg'),
+  liqi: p('liqi.jpg'),
+  chuguangxi: p('chuguangxi.jpg'),
+  changjian: p('changjian.jpg'),
+  zuyong: p('zuyong.jpg'),
+  qiwuqian: p('qiwuqian.jpg'),
+  zhangjiuling: p('zhangjiuling.jpg'),
+  wangwan: p('wangwan.jpg'),
+  zhangwei: p('zhangwei.jpg'),
+  // 中唐（20）
+  baijuyi: p('baijuyi.jpg'),
+  yuanzhen: p('yuanzhen.jpg'),
   hanyu: p('hanyu.jpg'),
   liuzongyuan: p('liuzongyuan.jpg'),
   liuyuxi: p('liuyuxi.jpg'),
+  mengjiao: p('mengjiao.jpg'),
+  jiadao: p('jiadao.jpg'),
+  zhangji: p('zhangji2.jpg'), // 张籍（jí，二声）
+  wangjian: p('wangjian.jpg'),
+  weiyingwu: p('weiyingwu.jpg'),
+  lihe: p('lihe.jpg'),
+  zhangjixu: p('zhangji4.jpg'), // 张继（jì，四声）
+  qianqi: p('qianqi.jpg'),
+  lulun: p('lulun.jpg'),
+  liyi: p('liyi.jpg'),
+  hanhong: p('hanhong.jpg'),
+  daishulun: p('daishulun.jpg'),
+  sikongshu: p('sikongshu.jpg'),
+  lishen: p('lishen.jpg'),
+  liuchangqing: p('liuzhangqing.jpg'), // 文件名按拼音 liuzhangqing
+  // 晚唐（15 有画像；郑谷 zhenggu、章碣 zhangjie、韩偓 hanwo 无画像，以姓氏印章兜底）
   lishangyin: p('lishangyin.jpg'),
   dumu: p('dumu.jpg'),
-  wangchangling: p('wangchangling.jpg'),
-  gaoshi: p('gaoshi.jpg'),
-  hezhizhang: p('hezhizhang.png'),
-  chenziang: p('chenziang.jpg'),
-  lihe: p('lihe.jpg'),
-  yuanzhen: p('yuanzhen.jpg'),
+  wentingyun: p('wentingyun.jpg'),
+  weizhuang: p('weizhuang.jpg'),
+  luoyin: p('luoyin.jpg'),
+  pirixiu: p('pirixiu.jpg'),
+  luguimeng: p('luguimeng.jpg'),
+  duxunhe: p('duxunhe.jpg'),
+  xuhun: p('xuhun.jpg'),
+  chentao: p('chentao.jpg'),
+  qintaoyu: p('qintaoyu.jpg'),
+  jinchangxu: p('jinchangxu.jpg'),
+  xuetao: p('xuetao.jpg'),
+  zhangmi: p('zhangbi.jpg'), // 张泌（bì，四声），文件名按拼音 zhangbi
+  huangchao: p('huangchao.jpg'),
 };
 
+/**
+ * 图源与授权明细。
+ * 全部画像取自百度百科各诗人词条配图（2026-12 收集整理，与库内诗人一一对应），
+ * 多为古画或古籍插图翻拍；具体授权状态以各词条页面为准。
+ */
 export const PORTRAIT_CREDITS: string[] = [
-  '李白：LiBai.jpg（梁楷《太白行吟图》等）· Public domain',
-  '杜甫：Dufu.jpg · Public domain',
-  '王维：Wang Wei.jpg · Public domain',
-  '白居易：南薰殿旧藏《唐名臣像》白乐天像 · Public domain',
-  '孟浩然：Meng Haoran.jpg · Public domain',
-  '韩愈：韩愈.jpg · Public domain',
-  '柳宗元：柳宗元肖像.jpg · Public domain',
-  '刘禹锡：刘禹锡像.JPG · CC BY-SA 3.0（Wikimedia Commons 上传者）',
-  '李商隐：Li Shangyin.GIF · Public domain',
-  '杜牧：Du Mu.jpg · Public domain',
-  '王昌龄：Tang dynasty poet Wang Changling.jpg · Public domain',
-  '高适：Tang dynasty poet Gao Shi.jpg · Public domain',
-  '贺知章：《四明人鑑》贺知章像 · Public domain',
-  '陈子昂：Tang dynasty poet Chen Zi\'ang.jpg · Public domain',
-  '李贺：Drawing of the Chinese poet Li He.jpg · Public domain',
-  '元稹：Yuan Chen.jpg · Public domain',
-  '杜审言：Tang dynasty poet Du Shenyan.jpg · Public domain',
-  '张九龄：Zhangjiuling.jpg · CC BY-SA 3.0（Wikimedia Commons 上传者）',
-  '薛涛：Xue Tao.jpg · Public domain',
+  '全部诗人画像：百度百科各诗人词条配图（2026-12 收集整理）',
 ];
 
 export function portraitOf(poetId: string): string | undefined {

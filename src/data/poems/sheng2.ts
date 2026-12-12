@@ -315,6 +315,53 @@ export const SHENG_POEMS_2: Poem[] = [
     textVerified: false,
     sources: REFS(R('qts', 'A'), R('tsjs', 'B', '碛中作条目')),
   },
+  {
+    id: 'censen-shanfangchunshi2',
+    title: '山房春事·其二',
+    poetId: 'censen',
+    genre: '七言绝句',
+    themes: ['咏史怀古'],
+    text: '梁园日暮乱飞鸦，极目萧条三两家。\n庭树不知人死尽，春来还发旧时花。',
+    date: { note: '系年无考' },
+    place: { loc: 'bianzhou', uncertain: true, note: '梁园故址在汴州（今河南开封）东南' },
+    background: '《山房春事》二首其二，梁园怀古，以庭树无情反衬人世沧桑，与《越中览古》同法。',
+    credibility: { date: 'D', place: 'C', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷二〇一（维基文库影印底本）；人死尽一作人去尽。',
+    sources: REFS(R('qts', 'A', '卷二〇一'), R('tsjs', 'B', '山房春事条目')),
+  },
+  // ═══════════ 王昌龄 ═══════════
+  {
+    id: 'wangchangling-songchaishiyu',
+    title: '送柴侍御',
+    poetId: 'wangchangling',
+    genre: '七言绝句',
+    themes: ['送别怀人'],
+    text: '流水通波接武冈，送君不觉有离伤。\n青山一道同云雨，明月何曾是两乡。',
+    date: { note: '系年无考，或作于贬龙标尉时' },
+    place: { uncertain: true, note: '或作于龙标（今湖南黔阳一带）' },
+    background: '送别诗中的旷达之作，「明月何曾是两乡」以共月消解离愁，与《送魏二》为昌龄送别名篇。',
+    credibility: { date: 'D', place: 'C', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷一四三（维基文库影印底本）；流水通波，通行本多作沅水通波。',
+    funFact: '王昌龄这句「明月何曾是两乡」，像是对初唐王勃「已觉山川是两乡」的一声隔代回应——王勃说山川无情、一水即两乡；王昌龄却说青山同云雨、明月共一乡。相隔上百年，两位姓王的诗人完成了一场没有见面的对话。',
+    sources: REFS(R('qts', 'A', '卷一四三'), R('tsjs', 'B', '送柴侍御条目')),
+  },
+  {
+    id: 'wangchangling-songweier',
+    title: '送魏二',
+    poetId: 'wangchangling',
+    genre: '七言绝句',
+    themes: ['送别怀人'],
+    text: '醉别江楼橘柚香，江风引雨入舟凉。\n忆君遥在潇湘月，愁听清猿梦里长。',
+    date: { note: '系年无考' },
+    place: { uncertain: true, note: '送别地待考' },
+    background: '以「橘柚香」写秋别，末二句悬想友人在潇湘月下听猿，愁情绵渺。',
+    credibility: { date: 'D', place: 'D', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷一四三（维基文库影印底本）；潇湘月一作湘山月。',
+    sources: REFS(R('qts', 'A', '卷一四三'), R('tsjs', 'B', '送魏二条目')),
+  },
 
   // ═══════════ 崔颢 ═══════════
   {
@@ -334,7 +381,7 @@ export const SHENG_POEMS_2: Poem[] = [
   },
   {
     id: 'cuihao-changganxing',
-    title: '长干行·其一',
+    title: '长干曲·其一',
     poetId: 'cuihao',
     genre: '五言绝句（乐府）',
     themes: ['爱情与友情'],
@@ -343,8 +390,24 @@ export const SHENG_POEMS_2: Poem[] = [
     place: { loc: 'jinling', uncertain: true, note: '长干、横塘皆在金陵，具体创作地点待考' },
     background: '以船家女口吻写萍水相逢之问，情态宛然。',
     credibility: { date: 'C', place: 'C', text: 'A' },
-    textVerified: false,
-    sources: REFS(R('qts', 'A'), R('tsjs', 'B', '长干行条目')),
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷一三〇《长干曲四首》其一（维基文库影印底本，题一作《江南曲》）；或恐一作或可。',
+    sources: REFS(R('qts', 'A', '卷一三〇'), R('tsjs', 'B', '长干曲条目')),
+  },
+  {
+    id: 'cuihao-changganqu2',
+    title: '长干曲·其二',
+    poetId: 'cuihao',
+    genre: '五言绝句（乐府）',
+    themes: ['爱情与友情'],
+    text: '家临九江水，来去九江侧。\n同是长干人，自小不相识。',
+    date: { note: '具体创作年份待考' },
+    place: { loc: 'jinling', uncertain: true, note: '长干在金陵，具体创作地点待考' },
+    background: '《长干曲四首》其二，紧承上首一问作答：同是长干人而自小不识，萍水相逢之憾尽在其中。',
+    credibility: { date: 'C', place: 'C', text: 'A' },
+    textVerified: true,
+    variantNote: '文本据《全唐诗》卷一三〇（维基文库影印底本）；自小一作生小。',
+    sources: REFS(R('qts', 'A', '卷一三〇'), R('tsjs', 'B', '长干曲条目')),
   },
 
   // ═══════════ 李颀 ═══════════
@@ -484,7 +547,7 @@ export const SHENG_POEMS_2: Poem[] = [
 },
 {
   "id": "wangchangling-changxin",
-  "title": "长信怨·其三",
+  "title": "长信秋词·其三",
   "poetId": "wangchangling",
   "genre": "七言绝句（乐府）",
   "themes": [
@@ -498,7 +561,7 @@ export const SHENG_POEMS_2: Poem[] = [
     "uncertain": true,
     "note": "宫怨题材，非纪实"
   },
-  "background": "写失宠宫人之怨，以寒鸦反衬，哀婉入骨。",
+  "background": "写失宠宫人之怨，以寒鸦反衬，哀婉入骨。一作《长信怨》。",
   "credibility": {
     "date": "C",
     "place": "C",
@@ -513,7 +576,44 @@ export const SHENG_POEMS_2: Poem[] = [
     {
       "source": "tsjs",
       "credibility": "B",
-      "detail": "长信怨·其三条目"
+      "detail": "长信秋词·其三条目"
+    }
+  ]
+},
+{
+  "id": "wangchangling-changxin1",
+  "title": "长信秋词·其一",
+  "poetId": "wangchangling",
+  "genre": "七言绝句（乐府）",
+  "themes": [
+    "爱情与友情"
+  ],
+  "text": "金井梧桐秋叶黄，珠帘不卷夜来霜。\n熏笼玉枕无颜色，卧听南宫清漏长。",
+  "date": {
+    "note": "具体创作年份待考"
+  },
+  "place": {
+    "uncertain": true,
+    "note": "宫怨题材，非纪实"
+  },
+  "background": "《长信秋词五首》其一，写长信宫秋夜：霜重帘垂，卧听清漏，一夜无眠而君恩已断。",
+  "credibility": {
+    "date": "C",
+    "place": "C",
+    "text": "A"
+  },
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷一四三（维基文库影印底本）；熏笼一作金笼、熏炉。",
+  "sources": [
+    {
+      "source": "qts",
+      "credibility": "A",
+      "detail": "卷一四三"
+    },
+    {
+      "source": "tsjs",
+      "credibility": "B",
+      "detail": "长信秋词条目"
     }
   ]
 },
@@ -614,7 +714,8 @@ export const SHENG_POEMS_2: Poem[] = [
     "place": "B",
     "text": "A"
   },
-  "textVerified": false,
+  "textVerified": true,
+  "variantNote": "文本据《全唐诗》卷二〇〇（维基文库影印底本）。",
   "sources": [
     {
       "source": "qts",
