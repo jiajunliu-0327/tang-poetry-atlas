@@ -395,7 +395,7 @@ export default function App() {
             {histLen > 0 && (
               <button className="panel-back" onClick={goBack} title="回退到上一个界面">◀ 回退</button>
             )}
-            <button className="panel-close" onClick={closePanel} title="关闭">×</button>
+            <button className="panel-close" onClick={closePanel} title="关闭">✕ 关闭</button>
           </div>
         </div>
         {content}

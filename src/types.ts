@@ -187,8 +187,8 @@ export interface PoetRelation {
 /** 疆域特殊区域 */
 export interface SpecialZone {
   name: string;
-  polygon: [number, number][];
-  type: 'jimi' | 'nominal' | 'fanzhen' | 'occupied'; // 羁縻 | 名义控制 | 藩镇割据 | 敌方占领
+  polygons: [number, number][][]; // 可能跨多块（多环）
+  type: 'jimi' | 'nominal' | 'fanzhen' | 'occupied' | 'rival' | 'neighbor'; // 羁縻 | 名义控制 | 藩镇割据 | 敌方占领 | 敌对政权 | 周边政权
   note: string;
 }
 
@@ -197,7 +197,7 @@ export interface Territory {
   name: string;
   start: number;
   end: number;
-  polygon: [number, number][]; // 示意性边界（虚线渲染）
+  polygons: [number, number][][]; // 示意性边界（虚线渲染），可能为多块飞地
   zones?: SpecialZone[];
   note: string;
   credibility: Cred;

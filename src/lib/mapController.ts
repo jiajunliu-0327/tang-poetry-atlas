@@ -110,7 +110,7 @@ export class MapController {
       maxZoom: 8,
       zoomSnap: 0.5, // 允许半级缩放
       center: [33.6, 106.5], // 对准唐朝腹地（关中—中原—江淮—巴蜀）
-      zoom: 5.0,
+      zoom: 4.85, // 原 5.0 的 90% 比例（新版图西至咸海、北含漠北，默认视角稍广）
       maxBounds: L.latLngBounds([8, 60], [56, 142]),
       maxBoundsViscosity: 0.8,
       attributionControl: false,
@@ -407,43 +407,50 @@ export class MapController {
     const terr = TERRITORIES.find((t) => this.year >= t.start && this.year <= t.end);
     const period = territoryPeriodForYear(this.year);
     if (!terr) return;
-    const smoothRing = smooth(terr.polygon, true).map(toLL);
-    // 套边画法：填充 → 浅色外晕 → 深色虚线内边，疆域轮廓更醒目
-    L.polygon(smoothRing, {
-      stroke: false,
-      fillColor: period.color,
-      fillOpacity: 0.22,
-      interactive: false,
-    }).addTo(g);
-    L.polygon(smoothRing, {
-      stroke: true, weight: 5, color: '#f7efdd', opacity: 0.95, fill: false, interactive: false,
-    }).addTo(g);
-    L.polygon(smoothRing, {
-      stroke: true,
-      weight: 1.8,
-      color: '#6b4f2e',
-      opacity: 0.95,
-      dashArray: '7 5', // 不确定边界以虚线表达
-      fill: false,
-      interactive: false,
-    }).addTo(g);
+    // 主疆域可能由多块飞地组成（如西域四镇、剑南岭南），逐环绘制
+    for (const ring of terr.polygons) {
+      const smoothRing = smooth(ring, true).map(toLL);
+      // 套边画法：填充 → 浅色外晕 → 深色虚线内边，疆域轮廓更醒目
+      L.polygon(smoothRing, {
+        stroke: false,
+        fillColor: period.color,
+        fillOpacity: 0.22,
+        interactive: false,
+      }).addTo(g);
+      L.polygon(smoothRing, {
+        stroke: true, weight: 5, color: '#f7efdd', opacity: 0.95, fill: false, interactive: false,
+      }).addTo(g);
+      L.polygon(smoothRing, {
+        stroke: true,
+        weight: 1.8,
+        color: '#6b4f2e',
+        opacity: 0.95,
+        dashArray: '7 5', // 不确定边界以虚线表达
+        fill: false,
+        interactive: false,
+      }).addTo(g);
+    }
     for (const zone of terr.zones ?? []) {
       const fill =
         zone.type === 'jimi' ? '#b08d4f'
         : zone.type === 'fanzhen' ? '#a83a2b'
         : zone.type === 'occupied' ? '#8a6a5a'
+        : zone.type === 'rival' ? '#5a6b8c'
+        : zone.type === 'neighbor' ? '#5f8a7d'
         : '#8a7f68';
-      const poly = L.polygon(smooth(zone.polygon, true).map(toLL), {
-        color: fill,
-        weight: 1.4,
-        opacity: 0.9,
-        dashArray: '4 5',
-        fillColor: fill,
-        fillOpacity: zone.type === 'fanzhen' ? 0.24 : zone.type === 'occupied' ? 0.2 : 0.14,
-        interactive: true,
-      });
-      poly.bindTooltip(`${zone.name}｜${zone.note}`, { direction: 'top', opacity: 0.96 });
-      poly.addTo(g);
+      for (const ring of zone.polygons) {
+        const poly = L.polygon(smooth(ring, true).map(toLL), {
+          color: fill,
+          weight: 1.4,
+          opacity: 0.9,
+          dashArray: '4 5',
+          fillColor: fill,
+          fillOpacity: zone.type === 'fanzhen' ? 0.24 : zone.type === 'occupied' ? 0.2 : 0.14,
+          interactive: true,
+        });
+        poly.bindTooltip(`${zone.name}｜${zone.note}`, { direction: 'top', opacity: 0.96 });
+        poly.addTo(g);
+      }
     }
     // 疆域分期说明改由地图顶部横幅显示（terr-banner），不再于图中央标注
   }
@@ -908,7 +915,7 @@ export class MapController {
 
   /** 回到默认主视角（线性缩放动画，直接过渡到初始大小，无飞行弧线过冲） */
   resetView() {
-    this.map?.setView([33.6, 106.5], 5.0, { animate: true, duration: 1.0 });
+    this.map?.setView([33.6, 106.5], 4.85, { animate: true, duration: 1.0 });
   }
 
   private poetById(id: string) {

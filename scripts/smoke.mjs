@@ -93,9 +93,16 @@ try {
     for (const s of r.sources) ok(sourceIds.has(s.source), `关系${r.id}史料不存在: ${s.source}`);
   }
 
-  // 疆域
-  ok(TERRITORIES.length === 5, '疆域分期应为 5 期');
-  ok(TERRITORIES[0].start === 618 && TERRITORIES[4].end === 907, '疆域年份范围错误');
+  // 疆域（31 期快照，江山时序数据）
+  ok(TERRITORIES.length === 31, '疆域分期应为 31 期');
+  ok(TERRITORIES[0].start === 618 && TERRITORIES[TERRITORIES.length - 1].end === 907, '疆域年份范围错误');
+  for (let i = 0; i < TERRITORIES.length; i++) {
+    ok(TERRITORIES[i].polygons.length >= 1 && TERRITORIES[i].polygons[0].length >= 8, `疆域${TERRITORIES[i].id}多边形顶点过少`);
+    if (i > 0) ok(TERRITORIES[i - 1].end + 1 === TERRITORIES[i].start, `疆域${TERRITORIES[i].id}与上一期年份断档`);
+    for (const z of TERRITORIES[i].zones ?? []) {
+      ok(z.polygons.length >= 1 && z.polygons[0].length >= 4, `疆域${TERRITORIES[i].id}区域${z.name}多边形异常`);
+    }
+  }
 
   // 道级区划
   ok(CIRCUITS.length === 15, '开元十五道应为 15 个');

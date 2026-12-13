@@ -320,10 +320,10 @@ small { font-weight: normal; }
 }
 .legend-h { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
 .legend-h b { font-family: var(--font-head); letter-spacing: 2px; }
-.legend-h .x, .compare-chip .x, .panel-close {
+.legend-h .x, .compare-chip .x {
   background: none; border: none; font-size: 16px; color: var(--ink3); line-height: 1;
 }
-.legend-h .x:hover, .panel-close:hover { color: var(--seal); }
+.legend-h .x:hover { color: var(--seal); }
 .legend-card ul { list-style: none; }
 .legend-card li {
   display: flex; align-items: center; gap: 8px; padding: 2.5px 0;
@@ -356,11 +356,12 @@ small { font-weight: normal; }
 }
 .panel-caption { font-family: var(--font-head); letter-spacing: 3px; color: var(--ink2); font-size: 13px; }
 .panel-top-actions { display: flex; align-items: center; gap: 8px; }
-.panel-back {
+/* 面板顶部操作键（回退/关闭）统一设计语言：细边描边小胶囊 */
+.panel-back, .panel-close {
   border: 1px solid var(--line); background: var(--paper2); color: var(--ink2);
   font-size: 12px; padding: 2px 8px; border-radius: 4px; cursor: pointer; line-height: 1.4;
 }
-.panel-back:hover { color: var(--seal); border-color: var(--seal); }
+.panel-back:hover, .panel-close:hover { color: var(--seal); border-color: var(--seal); }
 .panel { display: flex; flex-direction: column; min-height: 0; flex: 1; overflow: hidden; }
 .panel-head { padding: 14px 16px 10px; border-bottom: 1px dashed var(--line); flex: none; }
 .panel-title { font-family: var(--font-head); font-size: 23px; letter-spacing: 1px; line-height: 1.25; }

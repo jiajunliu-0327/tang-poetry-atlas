@@ -147,4 +147,11 @@ export const SOURCES: Record<string, SourceRecord> = {
     edition: '《大正藏》本',
     note: '禅宗灯录，唐代禅僧传记与偈颂（如船子德诚）的主要依据',
   },
+  jsxs: {
+    id: 'jsxs',
+    title: '江山时序 jiangshan-map',
+    author: 'DeanChensj（GitHub 开源项目）',
+    edition: 'GPL-3.0；polity 疆域层源自 aourednik/historical-basemaps 等',
+    note: '唐朝疆域 31 期快照（618—907）与周边政权；历史边界为示意性近似，非测绘级边界',
+  },
 };

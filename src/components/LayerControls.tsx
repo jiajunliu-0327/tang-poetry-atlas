@@ -10,7 +10,7 @@ interface Props {
 }
 
 const LAYER_DEFS: { key: string; label: string; desc: string }[] = [
-  { key: 'territory', label: '唐朝疆域', desc: '随年份切换的示意边界（虚线=不确定）' },
+  { key: 'territory', label: '唐朝疆域', desc: '随年份切换（31 期快照，虚线=不确定边界）' },
   { key: 'circuits', label: '道级区划（开元十五道）', desc: '州府之上的大区划分，点击道区可查看下辖州府' },
   { key: 'neighbors', label: '周边政权与海域', desc: '吐蕃、回鹘、渤海、南诏等（随年份切换）及海域名' },
   { key: 'cities', label: '城市与州府', desc: '历史地名（可切换现代地名）' },
@@ -56,10 +56,10 @@ export function LayerControls({ layers, onToggle, mode, onMode, legendOpen, onTo
             <button className="x" onClick={onToggleLegend}>×</button>
           </div>
           <ul>
-            <li><i className="lg-territory" />唐朝疆域（学术简化示意，虚线表示边界不确定）</li>
+            <li><i className="lg-territory" />唐朝疆域（31 期快照随年份切换，虚线=不确定边界）</li>
             <li><i className="lg-circuit" />道级区划（开元十五道，示意）</li>
             <li><i className="lg-coast" />海岸线（示意）</li>
-            <li><i className="lg-neighbor" />周边政权标注（随年份切换）</li>
+            <li><i className="lg-neighbor" />周边政权（敌对方深蓝灰 · 邻国青绿 · 都护府/羁縻金棕，随年份切换）</li>
             <li><i className="lg-city" />城市 / 州府（○ 都城 ◎ 大州 · 县镇）</li>
             <li><i className="lg-river" />河流 · 山系</li>
             <li><i className="lg-poet" />诗人活动地点（当年）</li>
