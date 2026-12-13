@@ -8,7 +8,7 @@ import type { Poet } from '../types';
 const p = (file: string) => `${import.meta.env.BASE_URL}portraits/${file}`;
 
 export const PORTRAITS: Record<string, string> = {
-  // 初唐（10）
+  // 初唐（11）
   wangbo: p('wangbo.jpg'),
   yangjiong: p('yangjiong.jpg'),
   luzhaolin: p('luzhaolin.jpg'),
@@ -19,7 +19,8 @@ export const PORTRAITS: Record<string, string> = {
   dushenyan: p('dushenyan.jpg'),
   songzhiwen: p('songzhiwen.jpg'),
   shenquanqi: p('shenquanqi.jpg'),
-  // 盛唐（18）
+  liqiao: p('liqiao.jpg'),
+  // 盛唐（19 有画像；沈如筠 shenruyun 无画像，以姓氏印章兜底）
   libai: p('libai.jpg'),
   dufu: p('dufu.jpg'),
   wangwei: p('wangwei.jpg'),
@@ -38,7 +39,8 @@ export const PORTRAITS: Record<string, string> = {
   zhangjiuling: p('zhangjiuling.jpg'),
   wangwan: p('wangwan.jpg'),
   zhangwei: p('zhangwei.jpg'),
-  // 中唐（20）
+  liufangping: p('liufangping.jpg'),
+  // 中唐（26 有画像；李涉 lishe、刘皂 liuzao、窦巩 dougong、独孤及 duguji、船子德诚 chuanzi 无画像，以姓氏印章兜底）
   baijuyi: p('baijuyi.jpg'),
   yuanzhen: p('yuanzhen.jpg'),
   hanyu: p('hanyu.jpg'),
@@ -59,7 +61,13 @@ export const PORTRAITS: Record<string, string> = {
   sikongshu: p('sikongshu.jpg'),
   lishen: p('lishen.jpg'),
   liuchangqing: p('liuzhangqing.jpg'), // 文件名按拼音 liuzhangqing
-  // 晚唐（15 有画像；郑谷 zhenggu、章碣 zhangjie、韩偓 hanwo 无画像，以姓氏印章兜底）
+  cuihu: p('cuihu.jpg'),
+  yanzhenqing: p('yanzhenqing.jpg'),
+  lvwen: p('lvwen.jpg'),
+  zhangzhongsu: p('zhangzhongsu.jpg'),
+  chenyu: p('chenyu.jpg'),
+  shijianwu: p('shijianwu.jpg'),
+  // 晚唐（22 有画像；郑谷 zhenggu、章碣 zhangjie、韩偓 hanwo、高骈 gaopian、陈玉兰 chenyulan、崔橹 cuilu 无画像，以姓氏印章兜底）
   lishangyin: p('lishangyin.jpg'),
   dumu: p('dumu.jpg'),
   wentingyun: p('wentingyun.jpg'),
@@ -75,6 +83,13 @@ export const PORTRAITS: Record<string, string> = {
   xuetao: p('xuetao.jpg'),
   zhangmi: p('zhangbi.jpg'), // 张泌（bì，四声），文件名按拼音 zhangbi
   huangchao: p('huangchao.jpg'),
+  lixianyong: p('lixianyong.jpg'),
+  zhangqiao: p('zhangqiao.jpg'),
+  luoye: p('luoye.jpg'),
+  peishuo: p('peishuo.jpg'),
+  caosong: p('caosong.jpg'),
+  shenbin: p('shenbin.jpg'),
+  zhaogu: p('zhaogu.jpg'),
 };
 
 /**
